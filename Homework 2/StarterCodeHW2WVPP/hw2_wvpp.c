@@ -232,8 +232,15 @@ void add_and_sort_county(struct list* listPtr, struct node* nodePtr) {
 	}
 	
 	// Insert the nodePtr node in the correct place in the list so that the list is sorted
-	// in descending order by population density.
+	// in descending order by population density. This is probably wrong.
 
+	struct node* currentNodePtr = listPtr->headPtr;
+	while (get_population_density(nodePtr) >= get_population_density(currentNodePtr->nextPtr)) {
+		currentNodePtr = currentNodePtr->nextPtr;
+	}
+	struct node* newNextPtr = currentNodePtr->nextPtr;
+	currentNodePtr->nextPtr = nodePtr;
+	nodePtr->nextPtr = newNextPtr;
 }
 
 /**
@@ -246,7 +253,7 @@ struct node* process_input_line(const char* data) {
 		return NULL;
 	}
 
-	// I don't even feel like looking at this one right now.
+	
 
 }
 
