@@ -1,6 +1,5 @@
 ﻿  Starting remote build
   Compiling sources:
-  ctest.c
   hw2_wvpp.c
 C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(38,20): warning : implicit declaration of function ‘malloc’ [-Wimplicit-function-declaration]
 C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(38,20): warning :    38 |  char* newString = malloc(sizeof(untrimmed));
@@ -49,32 +48,29 @@ C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\Star
 C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(95,3): warning :    95 |   exit(1);
 C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(95,3): warning :       |   ^~~~
 C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(95,3): message : include ‘<stdlib.h>’ or provide a declaration of ‘exit’
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(209,25): warning : incompatible implicit declaration of built-in function ‘malloc’
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(209,25): warning :   209 |  struct node* newNode = malloc(sizeof(struct node));
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(209,25): warning :       |                         ^~~~~~
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(209,25): message : include ‘<stdlib.h>’ or provide a declaration of ‘malloc’
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(212,3): warning : incompatible implicit declaration of built-in function ‘exit’
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(212,3): warning :   212 |   exit(1);
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(212,3): warning :       |   ^~~~
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(212,3): message : include ‘<stdlib.h>’ or provide a declaration of ‘exit’
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(215,23): warning : assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(215,23): warning :   215 |  newNode->county_name = county_name;
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(215,23): warning :       |                       ^
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(216,16): warning : assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(216,16): warning :   216 |  newNode->FIPS = fips_code;
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(216,16): warning :       |                ^
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(210,25): warning : incompatible implicit declaration of built-in function ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(210,25): warning :   210 |  struct node* newNode = malloc(sizeof(struct node));
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(210,25): warning :       |                         ^~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(210,25): message : include ‘<stdlib.h>’ or provide a declaration of ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(213,3): warning : incompatible implicit declaration of built-in function ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(213,3): warning :   213 |   exit(1);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(213,3): warning :       |   ^~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(213,3): message : include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(216,23): warning : assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(216,23): warning :   216 |  newNode->county_name = county_name;
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(216,23): warning :       |                       ^
 C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(217,16): warning : assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(217,16): warning :   217 |  newNode->seat = seat;
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(217,16): warning :   217 |  newNode->FIPS = fips_code;
 C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(217,16): warning :       |                ^
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(258,1): warning : control reaches end of non-void function [-Wreturn-type]
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(258,1): warning :   258 | }
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(258,1): warning :       | ^
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(285,1): warning : control reaches end of non-void function [-Wreturn-type]
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(285,1): warning :   285 | }
-C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(285,1): warning :       | ^
-  main_hw2_wvpp.c
-  test_hw2_wvpp.c
-  unity.c
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(218,16): warning : assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(218,16): warning :   218 |  newNode->seat = seat;
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(218,16): warning :       |                ^
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(267,1): warning : control reaches end of non-void function [-Wreturn-type]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(267,1): warning :   267 | }
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(267,1): warning :       | ^
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(294,1): warning : control reaches end of non-void function [-Wreturn-type]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(294,1): warning :   294 | }
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(294,1): warning :       | ^
   Linking objects
   StarterCodeHW2WVPP.vcxproj -> C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\bin\x64\Debug\StarterCodeHW2WVPP.out
   counties.txt

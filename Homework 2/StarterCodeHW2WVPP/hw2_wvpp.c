@@ -96,6 +96,7 @@ struct list* create_list(void) {
 	}
 
 	// STEP G2: Initialize all members of the created instance of the struct list type.
+	newList->headPtr = NULL;
 
 	return newList;
 }
@@ -155,7 +156,7 @@ const char* get_seat(struct node* nodePtr) {
 */
 int get_population(struct node* nodePtr) {
 	if (nodePtr == NULL) {
-		return -999;
+		return -1;
 	}
 	return nodePtr->population;
 }
@@ -167,7 +168,7 @@ int get_population(struct node* nodePtr) {
 */
 int get_area(struct node* nodePtr) {
 	if (nodePtr == NULL) {
-		return -999;
+		return -1;
 	}
 	return nodePtr->area;
 }
@@ -181,7 +182,7 @@ double get_population_density(struct node* nodePtr) {
 	if (nodePtr == NULL) {
 		return -1.0;
 	}
-	return nodePtr->population / nodePtr->area;
+	return (double)nodePtr->population / (double)nodePtr->area;
 }
 
 /**
@@ -217,6 +218,7 @@ struct node* create_county(const char* county_name, const char* fips_code, const
 	newNode->seat = seat;
 	newNode->population = population;
 	newNode->area = area;
+	newNode->nextPtr = NULL;
 
 	return newNode;
 }
@@ -230,17 +232,21 @@ void add_and_sort_county(struct list* listPtr, struct node* nodePtr) {
 	if (listPtr == NULL || nodePtr == NULL) {
 		return;
 	}
-	
-	// Insert the nodePtr node in the correct place in the list so that the list is sorted
-	// in descending order by population density. This is probably wrong.
+
+	if (listPtr->headPtr == NULL || get_population_density(nodePtr) > get_population_density(listPtr->headPtr)) {
+		nodePtr->nextPtr = listPtr->headPtr;
+		listPtr->headPtr = nodePtr;
+		return;
+	}
 
 	struct node* currentNodePtr = listPtr->headPtr;
-	while (get_population_density(nodePtr) >= get_population_density(currentNodePtr->nextPtr)) {
+	while (currentNodePtr->nextPtr != NULL &&
+		get_population_density(currentNodePtr->nextPtr) >= get_population_density(nodePtr)) {
 		currentNodePtr = currentNodePtr->nextPtr;
 	}
-	struct node* newNextPtr = currentNodePtr->nextPtr;
+
+	nodePtr->nextPtr = currentNodePtr->nextPtr;
 	currentNodePtr->nextPtr = nodePtr;
-	nodePtr->nextPtr = newNextPtr;
 }
 
 /**
