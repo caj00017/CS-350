@@ -2,7 +2,7 @@
  * @file hw2_wvpp.c
  * @brief Main file for Homework 2
  * @author Christopher Jones
- * @version 1
+ * @version 2
  */
 
 #include "hw2_wvpp.h"
