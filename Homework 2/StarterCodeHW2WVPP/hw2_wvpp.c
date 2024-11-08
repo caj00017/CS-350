@@ -8,6 +8,7 @@
 #include "hw2_wvpp.h"
 #include <stdio.h>
 
+// create node structure for county fields
 struct node {
 	char* county_name;
 	char* FIPS;
@@ -26,30 +27,49 @@ const char* get_programmer_name(void) {
 }
 
 /**
-* @brief Removes whitespace from the leading and trailing ends of a string
-* @param untrimmed String to remove whitespace from
-* @return New string with whitespace removed
-*/
+ * @brief Removes whitespace from the leading and trailing ends of a string
+ * @param untrimmed String to remove whitespace from
+ * @return New string with whitespace removed
+ */
 char* trim(const char* untrimmed) {
+
+	// return null if untrimmed string is null
 	if (untrimmed == NULL) {
 		return NULL;
 	}
 
-	char* newString = malloc(sizeof(untrimmed));
-	if (newString == NULL) {
+	// find first non whitespace character index
+	int first_nonspace = 0;
+	while (isspace(untrimmed[first_nonspace])) {
+		first_nonspace++;
+	}
+
+	// move characters to new string so values can be manipulated
+	size_t chars_to_move = strlen(untrimmed) - (size_t)first_nonspace;
+
+	char* trimmedPtr = (char*)malloc(sizeof(char) * chars_to_move);
+	if (trimmedPtr == NULL) {
 		puts("Could not allocate memory!");
 		exit(1);
 	}
 
-	// This logic is definitely wrong. Will come back to it later.
-	size_t size = sizeof(untrimmed) / sizeof(untrimmed[0]);
-	for (size_t i = 0; i < size; i++) {
-		if (isspace(untrimmed[i]) == 0) {
-			newString[i] = untrimmed[i];
-		}
+	// copy memory for trimmed string
+	memcpy(trimmedPtr, &untrimmed[first_nonspace], chars_to_move);
+
+	// null terminate the moved chars
+	for (size_t i = chars_to_move; i < strlen(trimmedPtr); i++) {
+		trimmedPtr[i] = '\0';
 	}
 
-	return newString;
+	// frim the trailing
+	size_t position_tail = strlen(trimmedPtr) - (size_t)1;
+	while (position_tail >= 0 && isspace(trimmedPtr[position_tail]))
+	{
+		trimmedPtr[position_tail] = '\0';
+		position_tail--;
+	}
+
+	return trimmedPtr;
 }
 
 /**
@@ -60,27 +80,34 @@ char* trim(const char* untrimmed) {
  * @return New string containing substring
  */
 char* substring(const char* source, unsigned int start_index, unsigned int end_index) {
+	
+	// return NULL if source is NULL
 	if (source == NULL) {
 		return NULL;
 	}
-	// directions say if start or end index is INVALID, return null. I interpreted this as if they are null, but this may not be true.
-	if (start_index == NULL || end_index == NULL) {
+
+	// if start or end index are invalid, return null
+	if (end_index > strlen(source) || start_index >= end_index) {
 		return NULL;
 	}
 
-	char* substring = malloc((end_index - start_index + 1) * sizeof(char));
+	// get length from start and end index.
+	size_t length = end_index - start_index;
+
+	// allocate memory for substring based on length
+	char* substring = malloc((length + 1) * sizeof(char));
+
+	// exit if memory could not be allocated
 	if (substring == NULL) {
 		puts("Could not allocate memory!");
 		exit(1);
 	}
 
-	int j;
-	for (int i = start_index; i < end_index; i++) {
-		j = 0;
-		substring[j] = source[i];
-		j++;
-	}
+	// copy the substring, include null terminator
+	strncpy(substring, source + start_index, length);
+	substring[length] = '\0';
 
+	// return the new substring
 	return substring;
 }
 
@@ -89,15 +116,20 @@ char* substring(const char* source, unsigned int start_index, unsigned int end_i
  * @return Pointer to new list
 */
 struct list* create_list(void) {
+
+	// allocate memory for new list
 	struct list* newList = malloc(sizeof(struct list));
+
+	// return NULL if memory cannot be allocated
 	if (newList == NULL) {
 		puts("Could not allocate memory!");
 		exit(1);
 	}
 
-	// STEP G2: Initialize all members of the created instance of the struct list type.
+	// initialize headPtr member
 	newList->headPtr = NULL;
 
+	// return the new List pointer
 	return newList;
 }
 
@@ -107,6 +139,8 @@ struct list* create_list(void) {
  * @return Head node for linked list, or NULL if list is empty
 */
 struct node* get_head_node(struct list* listPtr) {
+
+	// return head of the List if the List exists
 	if (listPtr == NULL) {
 		return NULL;
 	}
@@ -119,6 +153,8 @@ struct node* get_head_node(struct list* listPtr) {
  * @return Name of county
 */
 const char* get_county_name(struct node* nodePtr) {
+
+	// return county name if the node exists
 	if (nodePtr == NULL) {
 		return NULL;
 	}
@@ -131,6 +167,8 @@ const char* get_county_name(struct node* nodePtr) {
  * @return FIPS Code, or NULL if node is invalid
 */
 const char* get_fips_code(struct node* nodePtr) {
+
+	// return FIPS code if the node exists
 	if (nodePtr == NULL) {
 		return NULL;
 	}
@@ -143,6 +181,8 @@ const char* get_fips_code(struct node* nodePtr) {
  * @return Seat, or NULL if node is invalid
 */
 const char* get_seat(struct node* nodePtr) {
+
+	// return the county seat if the node exists
 	if (nodePtr == NULL) {
 		return NULL;
 	}
@@ -152,9 +192,11 @@ const char* get_seat(struct node* nodePtr) {
 /**
  * @brief Get population from specified node
  * @param nodePtr Node to get population from
- * @return Population, or -999 if node is invalid
+ * @return Population, or -1 if node is invalid
 */
 int get_population(struct node* nodePtr) {
+
+	// return the population if node is valid
 	if (nodePtr == NULL) {
 		return -1;
 	}
@@ -164,9 +206,11 @@ int get_population(struct node* nodePtr) {
 /**
  * @brief Get area from specified node
  * @param nodePtr Node to get area from
- * @return Area, or -999 if node is invalid
+ * @return Area, or -1 if node is invalid
 */
 int get_area(struct node* nodePtr) {
+
+	// return the area if node is valid
 	if (nodePtr == NULL) {
 		return -1;
 	}
@@ -174,14 +218,18 @@ int get_area(struct node* nodePtr) {
 }
 
 /**
- * @brief Get populationd density (population/area) for specified node
+ * @brief Get population density (population/area) for specified node
  * @param nodePtr Node to get population density for
- * @return Number of people per square mile, or -999 if node is invalid
+ * @return Number of people per square mile, or -1.0 if node is invalid
 */
 double get_population_density(struct node* nodePtr) {
+
+	// check for invalid node
 	if (nodePtr == NULL) {
 		return -1.0;
 	}
+
+	// calculate + return population density 
 	return (double)nodePtr->population / (double)nodePtr->area;
 }
 
@@ -191,6 +239,8 @@ double get_population_density(struct node* nodePtr) {
  * @return Next node, or NULL if there are no more nodes in the linked list
 */
 struct node* get_next_node(struct node* nodePtr) {
+
+	// return next node if node exists
 	if (nodePtr == NULL) {
 		return NULL;
 	}
@@ -207,12 +257,17 @@ struct node* get_next_node(struct node* nodePtr) {
  * @return New node loaded with data for the county
 */
 struct node* create_county(const char* county_name, const char* fips_code, const char* seat, int population, int area) {
+	
+	// allocate memory for new node
 	struct node* newNode = malloc(sizeof(struct node));
+
+	// exit if memory could not be allocated
 	if (newNode == NULL) {
 		puts("Could not allocate memory!");
 		exit(1);
 	}
 
+	// initialize members
 	newNode->county_name = county_name;
 	newNode->FIPS = fips_code;
 	newNode->seat = seat;
@@ -220,6 +275,7 @@ struct node* create_county(const char* county_name, const char* fips_code, const
 	newNode->area = area;
 	newNode->nextPtr = NULL;
 
+	// return new node
 	return newNode;
 }
 
@@ -229,23 +285,37 @@ struct node* create_county(const char* county_name, const char* fips_code, const
  * @param nodePtr Node containing county data
 */
 void add_and_sort_county(struct list* listPtr, struct node* nodePtr) {
+
+	// if list or node is null, do nothing
 	if (listPtr == NULL || nodePtr == NULL) {
 		return;
 	}
 
+	// if head is null, OR the new node's population density is higher than the head's
 	if (listPtr->headPtr == NULL || get_population_density(nodePtr) > get_population_density(listPtr->headPtr)) {
+		
+		// new node's next is the old head of the list 
 		nodePtr->nextPtr = listPtr->headPtr;
+
+		// new head of the list is the new node (since its pd is greater)
 		listPtr->headPtr = nodePtr;
+
 		return;
 	}
 
+	// initialize current node pointer to list head
 	struct node* currentNodePtr = listPtr->headPtr;
+
+	// iterate through the list searching for a greater (or equal) population density 
 	while (currentNodePtr->nextPtr != NULL &&
 		get_population_density(currentNodePtr->nextPtr) >= get_population_density(nodePtr)) {
 		currentNodePtr = currentNodePtr->nextPtr;
 	}
 
+	// new node's next gets the current node's next
 	nodePtr->nextPtr = currentNodePtr->nextPtr;
+
+	// current node's next becomes the new node
 	currentNodePtr->nextPtr = nodePtr;
 }
 
@@ -255,12 +325,26 @@ void add_and_sort_county(struct list* listPtr, struct node* nodePtr) {
  * @return New node storing data from the line
  */
 struct node* process_input_line(const char* data) {
+
+	// if there is no data, return NULL
 	if (data == NULL) { 
 		return NULL;
 	}
 
-	
+	// split data into columns for each member and trim whitespace
+	char* county_name = trim(substring(data, 0, 15));
+	char* FIPS = trim(substring(data, 16, 18));
+	char* seat = trim(substring(data, 27, 45));
+	char* population_string = trim(substring(data, 48, 57));
+	char* area_string = trim(substring(data, 60, 63));
 
+	// convert to int for int members
+	int population = atoi(population_string);
+	int area = atoi(area_string);
+
+	// create new county with processed members and return
+	struct node* countyNode = create_county(county_name, FIPS, seat, population, area);
+	return countyNode;
 }
 
 /**
@@ -269,11 +353,39 @@ struct node* process_input_line(const char* data) {
  * @param filename name of fixed-width column text file to load counties from
 */
 void load_counties(struct list* listPtr, const char* filename) {
+
+	// if the list is null, do nothing
 	if (listPtr == NULL) {
 		return;
 	}
 
-	// This one either.
+	// open file for reading
+	FILE* filePtr = fopen(filename, "r");
+
+	// if file could not be opened, do nothing
+	if (filePtr == NULL) {
+		return;
+	}
+
+	// create file input variable to be used with each county
+	char file_input[80];
+	
+	// skip first line
+	fgets(file_input, 80, filePtr);
+
+	// iterate through file contents
+	while (fgets(file_input, 80, filePtr) != NULL) {
+
+		// process each county from input line
+		struct node* currentCountyPtr = process_input_line(file_input);
+
+		// add county to list
+		add_and_sort_county(listPtr, currentCountyPtr);
+	}
+
+	// close file
+	fclose(filePtr);
+	filePtr = NULL;
 }
 
 /**
@@ -283,11 +395,62 @@ void load_counties(struct list* listPtr, const char* filename) {
  * @return 0 if successfully deleted, 1 if county did not exist
 */
 int delete_by_county_name(struct list* listPtr, const char* county_name) {
+	
+	// return 2 if list is null
 	if (listPtr == NULL) {
 		return 2;
 	}
 
-	// Remaining code goes here.
+	// return 1 if there are no nodes in the list
+	if (listPtr->headPtr == NULL) {
+		return 1;
+	}
+
+	// create current node for iteration, initialize to head
+	struct node* currentNodePtr = listPtr->headPtr;
+
+	// if head matches county name,
+	if (strcmp(currentNodePtr->county_name, county_name) == 0) {
+
+		// and it's the only node,
+		if (currentNodePtr->nextPtr == NULL) {
+
+			// remove the head.
+			listPtr->headPtr == NULL;
+			return 0;
+		}
+
+		// if it isn't the only node,
+		else {
+
+			// remove the head and cover its space
+			struct node* tempPtr = listPtr->headPtr;
+			listPtr->headPtr = currentNodePtr->nextPtr;	
+			free(tempPtr);
+			tempPtr = NULL;
+			return 0;
+		}
+	}
+	currentNodePtr = currentNodePtr->nextPtr;
+
+	// for each node in the list
+	while (currentNodePtr->nextPtr != NULL) {
+
+		// if the next node matches the county name,
+		if (strcmp(currentNodePtr->nextPtr->county_name, county_name) == 0) {
+			
+			// remove the node and cover its space
+			struct node* tempPtr = currentNodePtr->nextPtr;
+			currentNodePtr->nextPtr = currentNodePtr->nextPtr->nextPtr;
+			free(tempPtr);
+			tempPtr = NULL;
+			return 0;
+		}
+		currentNodePtr = currentNodePtr->nextPtr;
+	}
+
+	// return 1 if the county name was never found
+	return 1;
 }
 
 /**
@@ -296,9 +459,37 @@ int delete_by_county_name(struct list* listPtr, const char* county_name) {
  * @param filename CSV file to save counties in
 */
 void save_counties(struct list* listPtr, const char* filename) {
+
+	// if list is NULL, do nothing
 	if (listPtr == NULL) {
 		return;
 	}
 
-	// Remaining code goes here.
+	// open file for writing
+	FILE* filePtr = fopen(filename, "w");
+
+	// if file could not be opened, do nothing
+	if (filePtr == NULL) {
+		return;
+	}
+
+	// add header line to the file
+	fputs("County Name,FIPS Code,Seat,Population,Area,Population Density\n", filePtr);
+
+	// create current node for iteration and initialize to head
+	struct node* currentNodePtr = listPtr->headPtr;
+
+	// for each node in the list, 
+	while (currentNodePtr != NULL) {
+
+		// print each member of the current node
+		fprintf(filePtr, "%s,%s,%s,%d,%d,%.2lf\n",
+			currentNodePtr->county_name, currentNodePtr->FIPS, currentNodePtr->seat,
+			currentNodePtr->population, currentNodePtr->area, get_population_density(currentNodePtr));
+		currentNodePtr = currentNodePtr->nextPtr;
+	}
+
+	// close the file
+	fclose(filePtr);
+	filePtr = NULL;
 }
