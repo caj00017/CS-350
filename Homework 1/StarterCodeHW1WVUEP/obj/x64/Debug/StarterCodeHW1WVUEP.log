@@ -1,0 +1,11 @@
+﻿  Starting remote build
+  Compiling sources:
+  hw1_wvuep.c
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS 350\Starter Code HW1 WVUEP VS\StarterCodeHW1WVUEP\hw1_wvuep.c(61,22): warning : initialization discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS 350\Starter Code HW1 WVUEP VS\StarterCodeHW1WVUEP\hw1_wvuep.c(61,22): warning :    61 |  char* description = get_growth_rate_description(growth_rate);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS 350\Starter Code HW1 WVUEP VS\StarterCodeHW1WVUEP\hw1_wvuep.c(61,22): warning :       |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS 350\Starter Code HW1 WVUEP VS\StarterCodeHW1WVUEP\hw1_wvuep.c(71,6): warning : unused variable ‘enrollment’ [-Wunused-variable]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS 350\Starter Code HW1 WVUEP VS\StarterCodeHW1WVUEP\hw1_wvuep.c(71,6): warning :    71 |  int enrollment = initial_enrollment;
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS 350\Starter Code HW1 WVUEP VS\StarterCodeHW1WVUEP\hw1_wvuep.c(71,6): warning :       |      ^~~~~~~~~~
+  Linking objects
+  StarterCodeHW1WVUEP.vcxproj -> C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS 350\Starter Code HW1 WVUEP VS\StarterCodeHW1WVUEP\bin\x64\Debug\StarterCodeHW1WVUEP.out

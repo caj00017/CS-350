@@ -1,0 +1,96 @@
+﻿  Starting remote build
+  Compiling sources:
+  hw2_wvpp.c
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(43,9): warning : implicit declaration of function ‘isspace’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(43,9): warning :    43 |  while (isspace(untrimmed[first_nonspace])) {
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(43,9): warning :       |         ^~~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(48,25): warning : implicit declaration of function ‘strlen’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(48,25): warning :    48 |  size_t chars_to_move = strlen(untrimmed) - (size_t)first_nonspace;
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(48,25): warning :       |                         ^~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(48,25): warning : incompatible implicit declaration of built-in function ‘strlen’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(10,1): message : include ‘<string.h>’ or provide a declaration of ‘strlen’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(10,1): message :     9 | #include <stdio.h>
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(10,1): message :   +++ |+#include <string.h>
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(10,1): message :    10 |
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(50,28): warning : implicit declaration of function ‘malloc’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(50,28): warning :    50 |  char* trimmedPtr = (char*)malloc(sizeof(char) * chars_to_move);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(50,28): warning :       |                            ^~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(50,28): warning : incompatible implicit declaration of built-in function ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(10,1): message : include ‘<stdlib.h>’ or provide a declaration of ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(10,1): message :     9 | #include <stdio.h>
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(10,1): message :   +++ |+#include <stdlib.h>
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(10,1): message :    10 |
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(53,3): warning : implicit declaration of function ‘exit’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(53,3): warning :    53 |   exit(1);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(53,3): warning :       |   ^~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(53,3): warning : incompatible implicit declaration of built-in function ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(53,3): message : include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(57,2): warning : implicit declaration of function ‘memcpy’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(57,2): warning :    57 |  memcpy(trimmedPtr, &untrimmed[first_nonspace], chars_to_move);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(57,2): warning :       |  ^~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(57,2): warning : incompatible implicit declaration of built-in function ‘memcpy’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(57,2): message : include ‘<string.h>’ or provide a declaration of ‘memcpy’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(92,18): warning : incompatible implicit declaration of built-in function ‘strlen’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(92,18): warning :    92 |  if (end_index > strlen(source) || start_index >= end_index) {
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(92,18): warning :       |                  ^~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(92,18): message : include ‘<string.h>’ or provide a declaration of ‘strlen’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(100,20): warning : incompatible implicit declaration of built-in function ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(100,20): warning :   100 |  char* substring = malloc((length + 1) * sizeof(char));
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(100,20): warning :       |                    ^~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(100,20): message : include ‘<stdlib.h>’ or provide a declaration of ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(105,3): warning : incompatible implicit declaration of built-in function ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(105,3): warning :   105 |   exit(1);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(105,3): warning :       |   ^~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(105,3): message : include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(109,2): warning : implicit declaration of function ‘strncpy’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(109,2): warning :   109 |  strncpy(substring, source + start_index, length);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(109,2): warning :       |  ^~~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(109,2): warning : incompatible implicit declaration of built-in function ‘strncpy’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(109,2): message : include ‘<string.h>’ or provide a declaration of ‘strncpy’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(123,25): warning : incompatible implicit declaration of built-in function ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(123,25): warning :   123 |  struct list* newList = malloc(sizeof(struct list));
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(123,25): warning :       |                         ^~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(123,25): message : include ‘<stdlib.h>’ or provide a declaration of ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(128,3): warning : incompatible implicit declaration of built-in function ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(128,3): warning :   128 |   exit(1);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(128,3): warning :       |   ^~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(128,3): message : include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(264,25): warning : incompatible implicit declaration of built-in function ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(264,25): warning :   264 |  struct node* newNode = malloc(sizeof(struct node));
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(264,25): warning :       |                         ^~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(264,25): message : include ‘<stdlib.h>’ or provide a declaration of ‘malloc’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(269,3): warning : incompatible implicit declaration of built-in function ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(269,3): warning :   269 |   exit(1);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(269,3): warning :       |   ^~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(269,3): message : include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(273,23): warning : assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(273,23): warning :   273 |  newNode->county_name = county_name;
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(273,23): warning :       |                       ^
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(274,16): warning : assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(274,16): warning :   274 |  newNode->FIPS = fips_code;
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(274,16): warning :       |                ^
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(275,16): warning : assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(275,16): warning :   275 |  newNode->seat = seat;
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(275,16): warning :       |                ^
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(344,19): warning : implicit declaration of function ‘atoi’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(344,19): warning :   344 |  int population = atoi(population_string);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(344,19): warning :       |                   ^~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(415,6): warning : implicit declaration of function ‘strcmp’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(415,6): warning :   415 |  if (strcmp(currentNodePtr->county_name, county_name) == 0) {
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(415,6): warning :       |      ^~~~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(421,21): warning : statement with no effect [-Wunused-value]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(421,21): warning :   421 |    listPtr->headPtr == NULL;
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(421,21): warning :       |                     ^
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(431,4): warning : implicit declaration of function ‘free’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(431,4): warning :   431 |    free(tempPtr);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(431,4): warning :       |    ^~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(431,4): warning : incompatible implicit declaration of built-in function ‘free’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(431,4): message : include ‘<stdlib.h>’ or provide a declaration of ‘free’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(447,4): warning : incompatible implicit declaration of built-in function ‘free’
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(447,4): warning :   447 |    free(tempPtr);
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(447,4): warning :       |    ^~~~
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\hw2_wvpp.c(447,4): message : include ‘<stdlib.h>’ or provide a declaration of ‘free’
+  Linking objects
+  StarterCodeHW2WVPP.vcxproj -> C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 2\StarterCodeHW2WVPP\bin\x64\Debug\StarterCodeHW2WVPP.out
+  counties.txt
+          1 file(s) copied.
