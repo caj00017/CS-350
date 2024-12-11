@@ -77,6 +77,7 @@
   <PropertyGroup Label="UserMacros" />
   <ItemGroup>
     <ClCompile Include="ctest.c" />
+    <ClCompile Include="hw3_rnp.c" />
     <ClCompile Include="main_hw3_rnp.c" />
     <ClCompile Include="test_hw3_rnp.c" />
     <ClCompile Include="unity.c" />
