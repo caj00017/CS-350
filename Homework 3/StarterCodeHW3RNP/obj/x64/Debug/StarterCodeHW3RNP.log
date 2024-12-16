@@ -1,1 +1,8 @@
-﻿
+﻿  Starting remote build
+  Compiling sources:
+  hw3_rnp.c
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 3\StarterCodeHW3RNP\hw3_rnp.c(69,2): warning : implicit declaration of function ‘inet_aton’ [-Wimplicit-function-declaration]
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 3\StarterCodeHW3RNP\hw3_rnp.c(69,2): warning :    69 |  inet_aton(server_ip, &(address.sin_addr));
+C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 3\StarterCodeHW3RNP\hw3_rnp.c(69,2): warning :       |  ^~~~~~~~~
+  Linking objects
+  StarterCodeHW3RNP.vcxproj -> C:\Users\cjone\OneDrive\Documents\WVU Documents\Fall 2024\CS-350\Homework 3\StarterCodeHW3RNP\bin\x64\Debug\StarterCodeHW3RNP.out

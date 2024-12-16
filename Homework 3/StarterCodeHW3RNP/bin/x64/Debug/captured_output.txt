@@ -1,0 +1,2243 @@
+[INFO] Server will use port 1807 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 215] This is a client process.[Client 215] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 218] This is a client process.[PID 219] This is a client process.[PID 220] This is a client process.[Client 218] Could not connect to server: Invalid argument.
+[Client 219] Could not connect to server: Invalid argument.
+[Client 220] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 222] Received value 999 from Client PID 222.
+[Handler 222] Received value 9999 from Client PID 222.
+[Handler 222] Received value 999 from Client PID 222.
+[Handler 222] Received value 10000 from Client PID 222.
+[Handler 222] Received value 999 from Client PID 222.
+[Handler 222] Received value 10001 from Client PID 222.
+[Handler 222] Received value 999 from Client PID 222.
+[Handler 222] Received value 10002 from Client PID 222.
+[PID 222] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 226] Received value 999 from Client PID 226.
+[Handler 226] Received value 9999 from Client PID 226.
+[Handler 226] Received value 999 from Client PID 226.
+[Handler 226] Received value 10000 from Client PID 226.
+[Handler 226] Received value 999 from Client PID 226.
+[Handler 226] Received value 10001 from Client PID 226.
+[Handler 226] Received value 999 from Client PID 226.
+[Handler 226] Received value 10002 from Client PID 226.
+[Handler 226] Received value 999 from Client PID 226.
+[Handler 226] Received value 10003 from Client PID 226.
+[PID 226] Error receiving messages: Bad file descriptor
+.[Handler 226] Receieved 10 messages.
+[Handler 226] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 229] Received value 999 from Client PID 229.
+[Handler 229] Received value 9999 from Client PID 229.
+[Handler 229] Received value 999 from Client PID 229.
+[Handler 229] Received value 10000 from Client PID 229.
+[Handler 229] Received value 999 from Client PID 229.
+[Handler 229] Received value 10001 from Client PID 229.
+[Handler 229] Received value 999 from Client PID 229.
+[Handler 229] Received value 10002 from Client PID 229.
+[Handler 229] Received value 999 from Client PID 229.
+[Handler 229] Received value 10003 from Client PID 229.
+[Handler 229] Received value 999 from Client PID 229.
+[Handler 229] Received value 10004 from Client PID 229.
+[PID 229] Error receiving messages: Bad file descriptor
+.[Handler 229] Receieved 12 messages.
+[Handler 229] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 234] Received value 999 from Client PID 234.
+[Handler 234] Received value 9999 from Client PID 234.
+[Handler 234] Received value 999 from Client PID 234.
+[Handler 234] Received value 10000 from Client PID 234.
+[Handler 234] Received value 999 from Client PID 234.
+[Handler 234] Received value 10001 from Client PID 234.
+[Handler 234] Received value 999 from Client PID 234.
+[Handler 235] Received value 999 from Client PID 235.
+[Handler 234] Received value 10002 from Client PID 234.
+[Handler 235] Received value 9999 from Client PID 235.
+[PID 234] Error receiving messages: Bad file descriptor
+.[Handler 235] Received value 999 from Client PID 235.
+[Handler 234] Receieved 8 messages.
+[Handler 235] Received value 10000 from Client PID 235.
+[Handler 234] Handler process terminating.
+[Handler 235] Received value 999 from Client PID 235.
+[Handler 236] Received value 999 from Client PID 236.
+[Handler 235] Received value 10001 from Client PID 235.
+[Handler 236] Received value 9999 from Client PID 236.
+[Handler 235] Received value 999 from Client PID 235.
+[Handler 236] Received value 999 from Client PID 236.
+[Handler 235] Received value 10002 from Client PID 235.
+[Handler 236] Received value 10000 from Client PID 236.
+[PID 235] Error receiving messages: Bad file descriptor
+.[Handler 236] Received value 999 from Client PID 236.
+[Handler 237] Received value 999 from Client PID 237.
+[Handler 235] Receieved 8 messages.
+[Handler 236] Received value 10001 from Client PID 236.
+[Handler 237] Received value 9999 from Client PID 237.
+[Handler 236] Received value 999 from Client PID 236.
+[Handler 235] Handler process terminating.
+[Handler 237] Received value 999 from Client PID 237.
+[Handler 236] Received value 10002 from Client PID 236.
+[Handler 237] Received value 10000 from Client PID 237.
+[Handler 238] Received value 999 from Client PID 238.
+[PID 236] Error receiving messages: Bad file descriptor
+.[Handler 237] Received value 999 from Client PID 237.
+[Handler 238] Received value 9999 from Client PID 238.
+[Handler 237] Received value 10001 from Client PID 237.
+[Handler 236] Receieved 8 messages.
+[Handler 238] Received value 999 from Client PID 238.
+[Handler 237] Received value 999 from Client PID 237.
+[Handler 236] Handler process terminating.
+[Handler 237] Received value 10002 from Client PID 237.
+[Handler 238] Received value 10000 from Client PID 238.
+[PID 237] Error receiving messages: Bad file descriptor
+.[Handler 238] Received value 999 from Client PID 238.
+[Handler 237] Receieved 8 messages.
+[Handler 238] Received value 10001 from Client PID 238.
+[Handler 237] Handler process terminating.
+[Handler 238] Received value 999 from Client PID 238.
+[Handler 238] Received value 10002 from Client PID 238.
+[PID 238] Error receiving messages: Bad file descriptor
+.[Handler 238] Receieved 8 messages.
+[Handler 238] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 240] This process is a server.
+[PID 240] Could not bind to socket ID #240-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1974 for running program.
+[PID 241] This is a client process.[PID 242] This is a client process.[PID 243] This is a client process.[Server 186] This process is a server.
+[PID 244] This is a client process.[PID 186] Could not bind to socket ID #186-3: Invalid argument.
+[INFO] Server will use port 1283 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 336] This is a client process.[Client 336] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 339] This is a client process.[PID 340] This is a client process.[PID 341] This is a client process.[PID 342] This is a client process.[PID 343] This is a client process.[PID 344] This is a client process.[Client 339] Could not connect to server: Invalid argument.
+[Client 340] Could not connect to server: Invalid argument.
+[Client 341] Could not connect to server: Invalid argument.
+[Client 342] Could not connect to server: Invalid argument.
+[Client 343] Could not connect to server: Invalid argument.
+[Client 344] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 346] Received value 999 from Client PID 346.
+[Handler 346] Received value 999 from Client PID 346.
+[PID 346] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 350] Received value 999 from Client PID 350.
+[Handler 350] Received value 999 from Client PID 350.
+[Handler 350] Received value 999 from Client PID 350.
+[Handler 350] Received value 999 from Client PID 350.
+[PID 350] Error receiving messages: Success
+.[Handler 350] Receieved 4 messages.
+[Handler 350] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 353] Received value 999 from Client PID 353.
+[Handler 353] Received value 999 from Client PID 353.
+[Handler 353] Received value 999 from Client PID 353.
+[PID 353] Error receiving messages: Success
+.[Handler 353] Receieved 3 messages.
+[Handler 353] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 358] Received value 999 from Client PID 358.
+[Handler 358] Received value 999 from Client PID 358.
+[Handler 358] Received value 999 from Client PID 358.
+[Handler 358] Received value 999 from Client PID 358.
+[Handler 358] Received value 999 from Client PID 358.
+[Handler 358] Received value 999 from Client PID 358.
+[PID 358] Error receiving messages: Success
+.[Handler 359] Received value 999 from Client PID 359.
+[Handler 359] Received value 999 from Client PID 359.
+[Handler 358] Receieved 6 messages.
+[Handler 359] Received value 999 from Client PID 359.
+[Handler 358] Handler process terminating.
+[Handler 359] Received value 999 from Client PID 359.
+[Handler 359] Received value 999 from Client PID 359.
+[Handler 360] Received value 999 from Client PID 360.
+[Handler 359] Received value 999 from Client PID 359.
+[Handler 360] Received value 999 from Client PID 360.
+[PID 359] Error receiving messages: Success
+.[Handler 360] Received value 999 from Client PID 360.
+[Handler 359] Receieved 6 messages.
+[Handler 360] Received value 999 from Client PID 360.
+[Handler 359] Handler process terminating.
+[Handler 360] Received value 999 from Client PID 360.
+[Handler 361] Received value 999 from Client PID 361.
+[Handler 360] Received value 999 from Client PID 360.
+[Handler 361] Received value 999 from Client PID 361.
+[PID 360] Error receiving messages: Success
+.[Handler 361] Received value 999 from Client PID 361.
+[Handler 360] Receieved 6 messages.
+[Handler 361] Received value 999 from Client PID 361.
+[Handler 360] Handler process terminating.
+[Handler 361] Received value 999 from Client PID 361.
+[Handler 361] Received value 999 from Client PID 361.
+[PID 361] Error receiving messages: Success
+.[Handler 361] Receieved 6 messages.
+[Handler 361] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 363] This process is a server.
+[PID 363] Could not bind to socket ID #363-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1680 for running program.
+[PID 364] This is a client process.[PID 365] This is a client process.[PID 366] This is a client process.[Server 307] This process is a server.
+[PID 367] This is a client process.[PID 307] Could not bind to socket ID #307-3: Invalid argument.
+[INFO] Server will use port 1759 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 459] This is a client process.[Client 459] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 462] This is a client process.[PID 463] This is a client process.[PID 464] This is a client process.[PID 465] This is a client process.[PID 466] This is a client process.[Client 462] Could not connect to server: Invalid argument.
+[Client 463] Could not connect to server: Invalid argument.
+[Client 464] Could not connect to server: Invalid argument.
+[Client 465] Could not connect to server: Invalid argument.
+[Client 466] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 468] Received value 999 from Client PID 468.
+[Handler 468] Received value 999 from Client PID 468.
+[PID 468] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 472] Received value 999 from Client PID 472.
+[Handler 472] Received value 999 from Client PID 472.
+[PID 472] Error receiving messages: Success
+.[Handler 472] Receieved 2 messages.
+[Handler 472] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 475] Received value 999 from Client PID 475.
+[Handler 475] Received value 999 from Client PID 475.
+[Handler 475] Received value 999 from Client PID 475.
+[PID 475] Error receiving messages: Success
+.[Handler 475] Receieved 3 messages.
+[Handler 475] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 480] Received value 999 from Client PID 480.
+[Handler 480] Received value 999 from Client PID 480.
+[PID 480] Error receiving messages: Success
+.[Handler 480] Receieved 2 messages.
+[Handler 480] Handler process terminating.
+[Handler 481] Received value 999 from Client PID 481.
+[Handler 481] Received value 999 from Client PID 481.
+[PID 481] Error receiving messages: Success
+.[Handler 481] Receieved 2 messages.
+[Handler 481] Handler process terminating.
+[Handler 482] Received value 999 from Client PID 482.
+[Handler 482] Received value 999 from Client PID 482.
+[PID 482] Error receiving messages: Success
+.[Handler 482] Receieved 2 messages.
+[Handler 482] Handler process terminating.
+[Handler 483] Received value 999 from Client PID 483.
+[Handler 483] Received value 999 from Client PID 483.
+[PID 483] Error receiving messages: Success
+.[Handler 483] Receieved 2 messages.
+[Handler 484] Received value 999 from Client PID 484.
+[Handler 484] Received value 999 from Client PID 484.
+[Handler 483] Handler process terminating.
+[PID 484] Error receiving messages: Success
+.[Handler 484] Receieved 2 messages.
+[Handler 484] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 486] This process is a server.
+[PID 486] Could not bind to socket ID #486-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1392 for running program.
+[PID 487] This is a client process.[PID 488] This is a client process.[PID 489] This is a client process.[Server 430] This process is a server.
+[PID 490] This is a client process.[PID 430] Could not bind to socket ID #430-3: Invalid argument.
+[INFO] Server will use port 1024 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 582] This is a client process.[Client 582] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 585] This is a client process.[PID 586] This is a client process.[PID 587] This is a client process.[PID 588] This is a client process.[Client 585] Could not connect to server: Invalid argument.
+[Client 586] Could not connect to server: Invalid argument.
+[Client 587] Could not connect to server: Invalid argument.
+[Client 588] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 590] Received value 999 from Client PID 590.
+[Handler 590] Received value 999 from Client PID 590.
+[Handler 590] Received value 999 from Client PID 590.
+[PID 590] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 594] Received value 999 from Client PID 594.
+[Handler 594] Received value 999 from Client PID 594.
+[Handler 594] Received value 999 from Client PID 594.
+[PID 594] Error receiving messages: Success
+.[Handler 594] Receieved 3 messages.
+[Handler 594] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 597] Received value 999 from Client PID 597.
+[Handler 597] Received value 999 from Client PID 597.
+[Handler 597] Received value 999 from Client PID 597.
+[Handler 597] Received value 999 from Client PID 597.
+[Handler 597] Received value 999 from Client PID 597.
+[Handler 597] Received value 999 from Client PID 597.
+[PID 597] Error receiving messages: Success
+.[Handler 597] Receieved 6 messages.
+[Handler 597] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 602] Received value 999 from Client PID 602.
+[Handler 602] Received value 999 from Client PID 602.
+[Handler 602] Received value 999 from Client PID 602.
+[PID 602] Error receiving messages: Success
+.[Handler 602] Receieved 3 messages.
+[Handler 602] Handler process terminating.
+[Handler 603] Received value 999 from Client PID 603.
+[Handler 603] Received value 999 from Client PID 603.
+[Handler 603] Received value 999 from Client PID 603.
+[PID 603] Error receiving messages: Success
+.[Handler 603] Receieved 3 messages.
+[Handler 603] Handler process terminating.
+[Handler 604] Received value 999 from Client PID 604.
+[Handler 604] Received value 999 from Client PID 604.
+[Handler 604] Received value 999 from Client PID 604.
+[PID 604] Error receiving messages: Success
+.[Handler 604] Receieved 3 messages.
+[Handler 604] Handler process terminating.
+[Handler 605] Received value 999 from Client PID 605.
+[Handler 605] Received value 999 from Client PID 605.
+[Handler 605] Received value 999 from Client PID 605.
+[PID 605] Error receiving messages: Success
+.[Handler 605] Receieved 3 messages.
+[Handler 606] Received value 999 from Client PID 606.
+[Handler 606] Received value 999 from Client PID 606.
+[Handler 605] Handler process terminating.
+[Handler 606] Received value 999 from Client PID 606.
+[PID 606] Error receiving messages: Success
+.[Handler 606] Receieved 3 messages.
+[Handler 606] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 608] This process is a server.
+[PID 608] Could not bind to socket ID #608-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1544 for running program.
+[PID 609] This is a client process.[PID 610] This is a client process.[PID 611] This is a client process.[PID 612] This is a client process.[Server 553] This process is a server.
+[PID 553] Could not bind to socket ID #553-3: Invalid argument.
+[INFO] Server will use port 1557 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 704] This is a client process.[Client 704] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 707] This is a client process.[PID 708] This is a client process.[PID 709] This is a client process.[PID 710] This is a client process.[Client 707] Could not connect to server: Invalid argument.
+[Client 708] Could not connect to server: Invalid argument.
+[Client 709] Could not connect to server: Invalid argument.
+[Client 710] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 712] Received value 999 from Client PID 712.
+[Handler 712] Received value 999 from Client PID 712.
+[Handler 712] Received value 999 from Client PID 712.
+[PID 712] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 716] Received value 999 from Client PID 716.
+[Handler 716] Received value 999 from Client PID 716.
+[Handler 716] Received value 999 from Client PID 716.
+[Handler 716] Received value 999 from Client PID 716.
+[PID 716] Error receiving messages: Success
+.[Handler 716] Receieved 4 messages.
+[Handler 716] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 719] Received value 999 from Client PID 719.
+[Handler 719] Received value 999 from Client PID 719.
+[Handler 719] Received value 999 from Client PID 719.
+[PID 719] Error receiving messages: Success
+.[Handler 719] Receieved 3 messages.
+[Handler 719] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 724] Received value 999 from Client PID 724.
+[Handler 724] Received value 999 from Client PID 724.
+[Handler 724] Received value 999 from Client PID 724.
+[Handler 724] Received value 999 from Client PID 724.
+[Handler 724] Received value 999 from Client PID 724.
+[Handler 724] Received value 999 from Client PID 724.
+[PID 724] Error receiving messages: Success
+.[Handler 725] Received value 999 from Client PID 725.
+[Handler 724] Receieved 6 messages.
+[Handler 725] Received value 999 from Client PID 725.
+[Handler 724] Handler process terminating.
+[Handler 725] Received value 999 from Client PID 725.
+[Handler 725] Received value 999 from Client PID 725.
+[Handler 725] Received value 999 from Client PID 725.
+[Handler 726] Received value 999 from Client PID 726.
+[Handler 725] Received value 999 from Client PID 725.
+[Handler 726] Received value 999 from Client PID 726.
+[PID 725] Error receiving messages: Success
+.[Handler 726] Received value 999 from Client PID 726.
+[Handler 726] Received value 999 from Client PID 726.
+[Handler 725] Receieved 6 messages.
+[Handler 726] Received value 999 from Client PID 726.
+[Handler 726] Received value 999 from Client PID 726.
+[Handler 725] Handler process terminating.
+[PID 726] Error receiving messages: Success
+.[Handler 726] Receieved 6 messages.
+[Handler 726] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 728] This process is a server.
+[PID 728] Could not bind to socket ID #728-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1480 for running program.
+[PID 729] This is a client process.[PID 730] This is a client process.[PID 731] This is a client process.[Server 675] This process is a server.
+[PID 732] This is a client process.[PID 675] Could not bind to socket ID #675-3: Invalid argument.
+[INFO] Server will use port 1368 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 824] This is a client process.[Client 824] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 827] This is a client process.[PID 828] This is a client process.[Client 827] Could not connect to server: Invalid argument.
+[Client 828] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 830] Received value 999 from Client PID 830.
+[Handler 830] Received value 999 from Client PID 830.
+[Handler 830] Received value 999 from Client PID 830.
+[Handler 830] Received value 999 from Client PID 830.
+[Handler 830] Received value 999 from Client PID 830.
+[Handler 830] Received value 999 from Client PID 830.
+[PID 830] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 834] Received value 999 from Client PID 834.
+[Handler 834] Received value 999 from Client PID 834.
+[Handler 834] Received value 999 from Client PID 834.
+[Handler 834] Received value 999 from Client PID 834.
+[Handler 834] Received value 999 from Client PID 834.
+[Handler 834] Received value 999 from Client PID 834.
+[PID 834] Error receiving messages: Success
+.[Handler 834] Receieved 6 messages.
+[Handler 834] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 837] Received value 999 from Client PID 837.
+[Handler 837] Received value 999 from Client PID 837.
+[Handler 837] Received value 999 from Client PID 837.
+[Handler 837] Received value 999 from Client PID 837.
+[Handler 837] Received value 999 from Client PID 837.
+[PID 837] Error receiving messages: Success
+.[Handler 837] Receieved 5 messages.
+[Handler 837] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 842] Received value 999 from Client PID 842.
+[Handler 842] Received value 999 from Client PID 842.
+[Handler 842] Received value 999 from Client PID 842.
+[PID 842] Error receiving messages: Success
+.[Handler 842] Receieved 3 messages.
+[Handler 842] Handler process terminating.
+[Handler 843] Received value 999 from Client PID 843.
+[Handler 843] Received value 999 from Client PID 843.
+[Handler 843] Received value 999 from Client PID 843.
+[PID 843] Error receiving messages: Success
+.[Handler 843] Receieved 3 messages.
+[Handler 843] Handler process terminating.
+[Handler 844] Received value 999 from Client PID 844.
+[Handler 844] Received value 999 from Client PID 844.
+[Handler 844] Received value 999 from Client PID 844.
+[PID 844] Error receiving messages: Success
+.[Handler 844] Receieved 3 messages.
+[Handler 844] Handler process terminating.
+[Handler 845] Received value 999 from Client PID 845.
+[Handler 845] Received value 999 from Client PID 845.
+[Handler 845] Received value 999 from Client PID 845.
+[PID 845] Error receiving messages: Success
+.[Handler 845] Receieved 3 messages.
+[Handler 845] Handler process terminating.
+[Handler 846] Received value 999 from Client PID 846.
+[Handler 846] Received value 999 from Client PID 846.
+[Handler 846] Received value 999 from Client PID 846.
+[PID 846] Error receiving messages: Success
+.[Handler 846] Receieved 3 messages.
+[Handler 846] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 848] This process is a server.
+[PID 848] Could not bind to socket ID #848-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1059 for running program.
+[PID 849] This is a client process.[PID 850] This is a client process.[PID 851] This is a client process.[PID 852] This is a client process.[Server 795] This process is a server.
+[PID 795] Could not bind to socket ID #795-3: Invalid argument.
+[INFO] Server will use port 1490 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 944] This is a client process.[Client 944] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 947] This is a client process.[PID 948] This is a client process.[PID 949] This is a client process.[PID 950] This is a client process.[PID 951] This is a client process.[PID 952] This is a client process.[Client 947] Could not connect to server: Invalid argument.
+[Client 948] Could not connect to server: Invalid argument.
+[Client 949] Could not connect to server: Invalid argument.
+[Client 950] Could not connect to server: Invalid argument.
+[Client 951] Could not connect to server: Invalid argument.
+[Client 952] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 954] Received value 999 from Client PID 954.
+[Handler 954] Received value 999 from Client PID 954.
+[PID 954] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 958] Received value 999 from Client PID 958.
+[Handler 958] Received value 999 from Client PID 958.
+[Handler 958] Received value 999 from Client PID 958.
+[Handler 958] Received value 999 from Client PID 958.
+[Handler 958] Received value 999 from Client PID 958.
+[PID 958] Error receiving messages: Success
+.[Handler 958] Receieved 5 messages.
+[Handler 958] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 961] Received value 999 from Client PID 961.
+[Handler 961] Received value 999 from Client PID 961.
+[Handler 961] Received value 999 from Client PID 961.
+[PID 961] Error receiving messages: Success
+.[Handler 961] Receieved 3 messages.
+[Handler 961] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 966] Received value 999 from Client PID 966.
+[Handler 966] Received value 999 from Client PID 966.
+[Handler 966] Received value 999 from Client PID 966.
+[Handler 966] Received value 999 from Client PID 966.
+[Handler 967] Received value 999 from Client PID 967.
+[Handler 966] Received value 999 from Client PID 966.
+[Handler 967] Received value 999 from Client PID 967.
+[Handler 966] Received value 999 from Client PID 966.
+[Handler 967] Received value 999 from Client PID 967.
+[PID 966] Error receiving messages: Success
+.[Handler 967] Received value 999 from Client PID 967.
+[Handler 967] Received value 999 from Client PID 967.
+[Handler 966] Receieved 6 messages.
+[Handler 968] Received value 999 from Client PID 968.
+[Handler 967] Received value 999 from Client PID 967.
+[Handler 966] Handler process terminating.
+[Handler 968] Received value 999 from Client PID 968.
+[PID 967] Error receiving messages: Success
+.[Handler 968] Received value 999 from Client PID 968.
+[Handler 967] Receieved 6 messages.
+[Handler 968] Received value 999 from Client PID 968.
+[Handler 969] Received value 999 from Client PID 969.
+[Handler 967] Handler process terminating.
+[Handler 968] Received value 999 from Client PID 968.
+[Handler 968] Received value 999 from Client PID 968.
+[Handler 969] Received value 999 from Client PID 969.
+[PID 968] Error receiving messages: Success
+.[Handler 969] Received value 999 from Client PID 969.
+[Handler 969] Received value 999 from Client PID 969.
+[Handler 968] Receieved 6 messages.
+[Handler 970] Received value 999 from Client PID 970.
+[Handler 969] Received value 999 from Client PID 969.
+[Handler 968] Handler process terminating.
+[Handler 969] Received value 999 from Client PID 969.
+[Handler 970] Received value 999 from Client PID 970.
+[PID 969] Error receiving messages: Success
+.[Handler 970] Received value 999 from Client PID 970.
+[Handler 970] Received value 999 from Client PID 970.
+[Handler 969] Receieved 6 messages.
+[Handler 970] Received value 999 from Client PID 970.
+[Handler 971] Received value 999 from Client PID 971.
+[Handler 970] Received value 999 from Client PID 970.
+[Handler 971] Received value 999 from Client PID 971.
+[PID 970] Error receiving messages: Success
+.[Handler 971] Received value 999 from Client PID 971.
+[Handler 970] Receieved 6 messages.
+[Handler 971] Received value 999 from Client PID 971.
+[Handler 969] Handler process terminating.
+[Handler 971] Received value 999 from Client PID 971.
+[Handler 971] Received value 999 from Client PID 971.
+[PID 971] Error receiving messages: Success
+.[Handler 971] Receieved 6 messages.
+[Handler 970] Handler process terminating.
+[Handler 971] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 973] This process is a server.
+[PID 973] Could not bind to socket ID #973-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1831 for running program.
+[PID 974] This is a client process.[PID 975] This is a client process.[PID 976] This is a client process.[Server 915] This process is a server.
+[PID 977] This is a client process.[PID 915] Could not bind to socket ID #915-3: Invalid argument.
+[INFO] Server will use port 1698 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 1069] This is a client process.[Client 1069] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 1072] This is a client process.[PID 1073] This is a client process.[PID 1074] This is a client process.[PID 1075] This is a client process.[PID 1076] This is a client process.[PID 1077] This is a client process.[Client 1072] Could not connect to server: Invalid argument.
+[Client 1073] Could not connect to server: Invalid argument.
+[Client 1074] Could not connect to server: Invalid argument.
+[Client 1075] Could not connect to server: Invalid argument.
+[Client 1076] Could not connect to server: Invalid argument.
+[Client 1077] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 1079] Received value 999 from Client PID 1079.
+[Handler 1079] Received value 999 from Client PID 1079.
+[PID 1079] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 1083] Received value 999 from Client PID 1083.
+[Handler 1083] Received value 999 from Client PID 1083.
+[Handler 1083] Received value 999 from Client PID 1083.
+[Handler 1083] Received value 999 from Client PID 1083.
+[Handler 1083] Received value 999 from Client PID 1083.
+[Handler 1083] Received value 999 from Client PID 1083.
+[PID 1083] Error receiving messages: Success
+.[Handler 1083] Receieved 6 messages.
+[Handler 1083] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 1086] Received value 999 from Client PID 1086.
+[Handler 1086] Received value 999 from Client PID 1086.
+[Handler 1086] Received value 999 from Client PID 1086.
+[Handler 1086] Received value 999 from Client PID 1086.
+[PID 1086] Error receiving messages: Success
+.[Handler 1086] Receieved 4 messages.
+[Handler 1086] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 1091] Received value 999 from Client PID 1091.
+[Handler 1091] Received value 999 from Client PID 1091.
+[Handler 1091] Received value 999 from Client PID 1091.
+[PID 1091] Error receiving messages: Success
+.[Handler 1091] Receieved 3 messages.
+[Handler 1092] Received value 999 from Client PID 1092.
+[Handler 1091] Handler process terminating.
+[Handler 1092] Received value 999 from Client PID 1092.
+[Handler 1092] Received value 999 from Client PID 1092.
+[PID 1092] Error receiving messages: Success
+.[Handler 1092] Receieved 3 messages.
+[Handler 1093] Received value 999 from Client PID 1093.
+[Handler 1092] Handler process terminating.
+[Handler 1093] Received value 999 from Client PID 1093.
+[Handler 1093] Received value 999 from Client PID 1093.
+[PID 1093] Error receiving messages: Success
+.[Handler 1094] Received value 999 from Client PID 1094.
+[Handler 1093] Receieved 3 messages.
+[Handler 1094] Received value 999 from Client PID 1094.
+[Handler 1093] Handler process terminating.
+[Handler 1094] Received value 999 from Client PID 1094.
+[PID 1094] Error receiving messages: Success
+.[Handler 1095] Received value 999 from Client PID 1095.
+[Handler 1094] Receieved 3 messages.
+[Handler 1095] Received value 999 from Client PID 1095.
+[Handler 1094] Handler process terminating.
+[Handler 1095] Received value 999 from Client PID 1095.
+[PID 1095] Error receiving messages: Success
+.[Handler 1095] Receieved 3 messages.
+[Handler 1095] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 1097] This process is a server.
+[PID 1097] Could not bind to socket ID #1097-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1647 for running program.
+[PID 1098] This is a client process.[PID 1099] This is a client process.[PID 1100] This is a client process.[PID 1101] This is a client process.[Server 1040] This process is a server.
+[PID 1040] Could not bind to socket ID #1040-3: Invalid argument.
+[INFO] Server will use port 1333 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 1193] This is a client process.[Client 1193] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 1196] This is a client process.[PID 1197] This is a client process.[Client 1196] Could not connect to server: Invalid argument.
+[Client 1197] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 1199] Received value 999 from Client PID 1199.
+[Handler 1199] Received value 999 from Client PID 1199.
+[Handler 1199] Received value 999 from Client PID 1199.
+[Handler 1199] Received value 999 from Client PID 1199.
+[Handler 1199] Received value 999 from Client PID 1199.
+[PID 1199] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 1203] Received value 999 from Client PID 1203.
+[Handler 1203] Received value 999 from Client PID 1203.
+[Handler 1203] Received value 999 from Client PID 1203.
+[Handler 1203] Received value 999 from Client PID 1203.
+[PID 1203] Error receiving messages: Success
+.[Handler 1203] Receieved 4 messages.
+[Handler 1203] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 1206] Received value 999 from Client PID 1206.
+[Handler 1206] Received value 999 from Client PID 1206.
+[Handler 1206] Received value 999 from Client PID 1206.
+[Handler 1206] Received value 999 from Client PID 1206.
+[PID 1206] Error receiving messages: Success
+.[Handler 1206] Receieved 4 messages.
+[Handler 1206] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 1211] Received value 999 from Client PID 1211.
+[Handler 1211] Received value 999 from Client PID 1211.
+[Handler 1211] Received value 999 from Client PID 1211.
+[Handler 1211] Received value 999 from Client PID 1211.
+[Handler 1211] Received value 999 from Client PID 1211.
+[Handler 1211] Received value 999 from Client PID 1211.
+[PID 1211] Error receiving messages: Success
+.[Handler 1212] Received value 999 from Client PID 1212.
+[Handler 1211] Receieved 6 messages.
+[Handler 1212] Received value 999 from Client PID 1212.
+[Handler 1211] Handler process terminating.
+[Handler 1212] Received value 999 from Client PID 1212.
+[Handler 1212] Received value 999 from Client PID 1212.
+[Handler 1212] Received value 999 from Client PID 1212.
+[Handler 1213] Received value 999 from Client PID 1213.
+[Handler 1212] Received value 999 from Client PID 1212.
+[Handler 1213] Received value 999 from Client PID 1213.
+[PID 1212] Error receiving messages: Success
+.[Handler 1213] Received value 999 from Client PID 1213.
+[Handler 1212] Receieved 6 messages.
+[Handler 1213] Received value 999 from Client PID 1213.
+[Handler 1212] Handler process terminating.
+[Handler 1213] Received value 999 from Client PID 1213.
+[Handler 1214] Received value 999 from Client PID 1214.
+[Handler 1214] Received value 999 from Client PID 1214.
+[Handler 1213] Received value 999 from Client PID 1213.
+[Handler 1214] Received value 999 from Client PID 1214.
+[PID 1213] Error receiving messages: Success
+.[Handler 1214] Received value 999 from Client PID 1214.
+[Handler 1214] Received value 999 from Client PID 1214.
+[Handler 1213] Receieved 6 messages.
+[Handler 1214] Received value 999 from Client PID 1214.
+[PID 1214] Error receiving messages: Success
+.[Handler 1215] Received value 999 from Client PID 1215.
+[Handler 1213] Handler process terminating.
+[Handler 1214] Receieved 6 messages.
+[Handler 1215] Received value 999 from Client PID 1215.
+[Handler 1214] Handler process terminating.
+[Handler 1215] Received value 999 from Client PID 1215.
+[Handler 1216] Received value 999 from Client PID 1216.
+[Handler 1215] Received value 999 from Client PID 1215.
+[Handler 1216] Received value 999 from Client PID 1216.
+[Handler 1215] Received value 999 from Client PID 1215.
+[Handler 1216] Received value 999 from Client PID 1216.
+[Handler 1215] Received value 999 from Client PID 1215.
+[Handler 1216] Received value 999 from Client PID 1216.
+[PID 1215] Error receiving messages: Success
+.[Handler 1216] Received value 999 from Client PID 1216.
+[Handler 1215] Receieved 6 messages.
+[Handler 1216] Received value 999 from Client PID 1216.
+[Handler 1215] Handler process terminating.
+[PID 1216] Error receiving messages: Success
+.[Handler 1216] Receieved 6 messages.
+[Handler 1216] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 1218] This process is a server.
+[PID 1218] Could not bind to socket ID #1218-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1089 for running program.
+[PID 1219] This is a client process.[PID 1220] This is a client process.[PID 1221] This is a client process.[PID 1222] This is a client process.[Server 1164] This process is a server.
+[PID 1164] Could not bind to socket ID #1164-3: Invalid argument.
+[INFO] Server will use port 1654 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 1314] This is a client process.[Client 1314] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 1317] This is a client process.[PID 1318] This is a client process.[PID 1319] This is a client process.[PID 1320] This is a client process.[PID 1321] This is a client process.[Client 1317] Could not connect to server: Invalid argument.
+[Client 1318] Could not connect to server: Invalid argument.
+[Client 1319] Could not connect to server: Invalid argument.
+[Client 1320] Could not connect to server: Invalid argument.
+[Client 1321] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 1323] Received value 999 from Client PID 1323.
+[Handler 1323] Received value 999 from Client PID 1323.
+[PID 1323] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 1327] Received value 999 from Client PID 1327.
+[Handler 1327] Received value 999 from Client PID 1327.
+[PID 1327] Error receiving messages: Success
+.[Handler 1327] Receieved 2 messages.
+[Handler 1327] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 1330] Received value 999 from Client PID 1330.
+[Handler 1330] Received value 999 from Client PID 1330.
+[Handler 1330] Received value 999 from Client PID 1330.
+[PID 1330] Error receiving messages: Success
+.[Handler 1330] Receieved 3 messages.
+[Handler 1330] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 1335] Received value 999 from Client PID 1335.
+[Handler 1335] Received value 999 from Client PID 1335.
+[Handler 1335] Received value 999 from Client PID 1335.
+[PID 1335] Error receiving messages: Success
+.[Handler 1336] Received value 999 from Client PID 1336.
+[Handler 1335] Receieved 3 messages.
+[Handler 1335] Handler process terminating.
+[Handler 1336] Received value 999 from Client PID 1336.
+[Handler 1336] Received value 999 from Client PID 1336.
+[PID 1336] Error receiving messages: Success
+.[Handler 1336] Receieved 3 messages.
+[Handler 1336] Handler process terminating.
+[Handler 1337] Received value 999 from Client PID 1337.
+[Handler 1337] Received value 999 from Client PID 1337.
+[Handler 1337] Received value 999 from Client PID 1337.
+[PID 1337] Error receiving messages: Success
+.[Handler 1337] Receieved 3 messages.
+[Handler 1337] Handler process terminating.
+[Handler 1338] Received value 999 from Client PID 1338.
+[Handler 1338] Received value 999 from Client PID 1338.
+[Handler 1338] Received value 999 from Client PID 1338.
+[PID 1338] Error receiving messages: Success
+.[Handler 1338] Receieved 3 messages.
+[Handler 1338] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 1340] This process is a server.
+[PID 1340] Could not bind to socket ID #1340-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1818 for running program.
+[PID 1341] This is a client process.[PID 1342] This is a client process.[PID 1343] This is a client process.[Server 1285] This process is a server.
+[PID 1344] This is a client process.[PID 1285] Could not bind to socket ID #1285-3: Invalid argument.
+[INFO] Server will use port 1417 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 1436] This is a client process.
+[Client 1436] Could not connect to server: Invalid argument.
+
+Step 2l: Running fork_clients test...
+[PID 1439] This is a client process.
+[PID 1440] This is a client process.
+[PID 1441] This is a client process.
+[Client 1439] Could not connect to server: Invalid argument.
+[Client 1440] Could not connect to server: Invalid argument.
+[Client 1441] Could not connect to server: Invalid argument.
+
+Step 2m: Running receive_messages test...
+[Handler 1443] Received value 999 from Client PID 1443.
+[Handler 1443] Received value 999 from Client PID 1443.
+[PID 1443] Error receiving messages: Success
+.
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 1447] Received value 999 from Client PID 1447.
+[Handler 1447] Received value 999 from Client PID 1447.
+[Handler 1447] Received value 999 from Client PID 1447.
+[Handler 1447] Received value 999 from Client PID 1447.
+[PID 1447] Error receiving messages: Success
+.[Handler 1447] Receieved 4 messages.
+[Handler 1447] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 1450] Received value 999 from Client PID 1450.
+[Handler 1450] Received value 999 from Client PID 1450.
+[Handler 1450] Received value 999 from Client PID 1450.
+[Handler 1450] Received value 999 from Client PID 1450.
+[Handler 1450] Received value 999 from Client PID 1450.
+[PID 1450] Error receiving messages: Success
+.[Handler 1450] Receieved 5 messages.
+[Handler 1450] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 1455] Received value 999 from Client PID 1455.
+[Handler 1455] Received value 999 from Client PID 1455.
+[PID 1455] Error receiving messages: Success
+.[Handler 1455] Receieved 2 messages.
+[Handler 1455] Handler process terminating.
+[Handler 1456] Received value 999 from Client PID 1456.
+[Handler 1456] Received value 999 from Client PID 1456.
+[PID 1456] Error receiving messages: Success
+.[Handler 1456] Receieved 2 messages.
+[Handler 1456] Handler process terminating.
+[Handler 1457] Received value 999 from Client PID 1457.
+[Handler 1457] Received value 999 from Client PID 1457.
+[PID 1457] Error receiving messages: Success
+.[Handler 1457] Receieved 2 messages.
+[Handler 1458] Received value 999 from Client PID 1458.
+[Handler 1458] Received value 999 from Client PID 1458.
+[PID 1458] Error receiving messages: Success
+.[Handler 1458] Receieved 2 messages.
+[Handler 1457] Handler process terminating.
+[Handler 1458] Handler process terminating.
+[Handler 1459] Received value 999 from Client PID 1459.
+[Handler 1459] Received value 999 from Client PID 1459.
+[PID 1459] Error receiving messages: Success
+.[Handler 1459] Receieved 2 messages.
+[Handler 1459] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 1461] This process is a server.
+[PID 1461] Could not bind to socket ID #1461-3: Invalid argument.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1489 for running program.
+[PID 1462] This is a client process.
+[PID 1463] This is a client process.
+[PID 1464] This is a client process.
+[Server 1407] This process is a server.
+[PID 1465] This is a client process.
+[PID 1407] Could not bind to socket ID #1407-3: Invalid argument.
+[INFO] Server will use port 1893 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 1557] This is a client process.
+
+Step 2l: Running fork_clients test...
+[PID 1560] This is a client process.
+[PID 1561] This is a client process.
+[PID 1562] This is a client process.
+[PID 1563] This is a client process.
+[PID 1564] This is a client process.
+
+Step 2m: Running receive_messages test...
+
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+
+Step 2p: Running fork_client_connection_handler test...
+
+Step 2q: Running wait_for_client_connections test...
+
+Step 2r: Running run_server test...
+[Server 1572] This process is a server.
+[PID 1572] Could not bind to socket ID #1572-4: Address already in use.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1119 for running program.
+[PID 1573] This is a client process.
+[PID 1574] This is a client process.
+[PID 1575] This is a client process.
+[Server 1528] This process is a server.
+[PID 1576] This is a client process.
+[Server 1528] Listening for connections.
+[Handler 1577] Received value 1573 from Client PID 1577.
+[Handler 1578] Received value 1574 from Client PID 1578.
+[Handler 1579] Received value 1575 from Client PID 1579.
+[Handler 1580] Received value 1576 from Client PID 1580.
+[Handler 1577] Received value 1573 from Client PID 1577.
+[Handler 1578] Received value 1574 from Client PID 1578.
+[Handler 1579] Received value 1575 from Client PID 1579.
+[Handler 1580] Received value 1576 from Client PID 1580.
+[Handler 1577] Received value 1573 from Client PID 1577.
+[Handler 1578] Received value 1574 from Client PID 1578.
+[Handler 1579] Received value 1575 from Client PID 1579.
+[Handler 1580] Received value 1576 from Client PID 1580.
+[Handler 1577] Received value 1573 from Client PID 1577.
+[Handler 1578] Received value 1574 from Client PID 1578.
+[Handler 1579] Received value 1575 from Client PID 1579.
+[Handler 1580] Received value 1576 from Client PID 1580.
+[Handler 1577] Received value 1573 from Client PID 1577.
+[Handler 1578] Received value 1574 from Client PID 1578.
+[Handler 1579] Received value 1575 from Client PID 1579.
+[Handler 1580] Received value 1576 from Client PID 1580.
+[PID 1577] Error receiving messages: Address already in use
+.[Handler 1577] Receieved 5 messages.
+[Handler 1577] Handler process terminating.
+[PID 1578] Error receiving messages: Address already in use
+.[Handler 1578] Receieved 5 messages.
+[Handler 1578] Handler process terminating.
+[PID 1579] Error receiving messages: Address already in use
+.[Handler 1579] Receieved 5 messages.
+[Handler 1579] Handler process terminating.
+[PID 1580] Error receiving messages: Address already in use
+.[Handler 1580] Receieved 5 messages.
+[Handler 1580] Handler process terminating.
+[Server 1528] Server terminating.
+[INFO] Server will use port 1402 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 1641] This is a client process.
+
+Step 2l: Running fork_clients test...
+[PID 1644] This is a client process.
+[PID 1645] This is a client process.
+[PID 1646] This is a client process.
+
+Step 2m: Running receive_messages test...
+
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+
+Step 2p: Running fork_client_connection_handler test...
+
+Step 2q: Running wait_for_client_connections test...
+
+Step 2r: Running run_server test...
+[Server 1654] This process is a server.
+[PID 1654] Could not bind to socket ID #1654-4: Address already in use.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1381 for running program.
+[PID 1655] This is a client process.
+[PID 1656] This is a client process.
+[PID 1657] This is a client process.
+[Server 1612] This process is a server.
+[PID 1658] This is a client process.
+[Server 1612] Listening for connections.
+[Handler 1659] Received value 1655 from Client PID 1659.
+[Handler 1660] Received value 1656 from Client PID 1660.
+[Handler 1661] Received value 1657 from Client PID 1661.
+[Handler 1662] Received value 1658 from Client PID 1662.
+[Handler 1659] Received value 1655 from Client PID 1659.
+[Handler 1660] Received value 1656 from Client PID 1660.
+[Handler 1661] Received value 1657 from Client PID 1661.
+[Handler 1662] Received value 1658 from Client PID 1662.
+[Handler 1659] Received value 1655 from Client PID 1659.
+[Handler 1660] Received value 1656 from Client PID 1660.
+[Handler 1661] Received value 1657 from Client PID 1661.
+[Handler 1662] Received value 1658 from Client PID 1662.
+[Handler 1659] Received value 1655 from Client PID 1659.
+[Handler 1660] Received value 1656 from Client PID 1660.
+[Handler 1661] Received value 1657 from Client PID 1661.
+[Handler 1662] Received value 1658 from Client PID 1662.
+[Handler 1659] Received value 1655 from Client PID 1659.
+[Handler 1660] Received value 1656 from Client PID 1660.
+[Handler 1661] Received value 1657 from Client PID 1661.
+[Handler 1662] Received value 1658 from Client PID 1662.
+[PID 1659] Error receiving messages: Address already in use
+.[Handler 1659] Receieved 5 messages.
+[PID 1660] Error receiving messages: Address already in use
+.[Handler 1659] Handler process terminating.
+[Handler 1660] Receieved 5 messages.
+[Handler 1660] Handler process terminating.
+[PID 1661] Error receiving messages: Address already in use
+.[Handler 1661] Receieved 5 messages.
+[Handler 1661] Handler process terminating.
+[PID 1662] Error receiving messages: Address already in use
+.[Handler 1662] Receieved 5 messages.
+[Handler 1662] Handler process terminating.
+[Server 1612] Server terminating.
+[INFO] Server will use port 1075 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 1754] This is a client process.
+
+Step 2l: Running fork_clients test...
+[PID 1757] This is a client process.
+[PID 1758] This is a client process.
+[PID 1759] This is a client process.
+[PID 1760] This is a client process.
+
+Step 2m: Running receive_messages test...
+
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+
+Step 2p: Running fork_client_connection_handler test...
+
+Step 2q: Running wait_for_client_connections test...
+
+Step 2r: Running run_server test...
+[Server 1768] This process is a server.
+[PID 1768] Could not bind to socket ID #1768-4: Address already in use.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1995 for running program.
+[PID 1769] This is a client process.
+[PID 1770] This is a client process.
+[PID 1771] This is a client process.
+[Server 1725] This process is a server.
+[PID 1772] This is a client process.
+[Server 1725] Listening for connections.
+[Handler 1773] Received value 1769 from Client PID 1773.
+[Handler 1774] Received value 1770 from Client PID 1774.
+[Handler 1775] Received value 1771 from Client PID 1775.
+[Handler 1776] Received value 1772 from Client PID 1776.
+[Handler 1773] Received value 1769 from Client PID 1773.
+[Handler 1774] Received value 1770 from Client PID 1774.
+[Handler 1775] Received value 1771 from Client PID 1775.
+[Handler 1776] Received value 1772 from Client PID 1776.
+[Handler 1773] Received value 1769 from Client PID 1773.
+[Handler 1774] Received value 1770 from Client PID 1774.
+[Handler 1775] Received value 1771 from Client PID 1775.
+[Handler 1776] Received value 1772 from Client PID 1776.
+[Handler 1773] Received value 1769 from Client PID 1773.
+[Handler 1774] Received value 1770 from Client PID 1774.
+[Handler 1775] Received value 1771 from Client PID 1775.
+[Handler 1776] Received value 1772 from Client PID 1776.
+[Handler 1773] Received value 1769 from Client PID 1773.
+[Handler 1774] Received value 1770 from Client PID 1774.
+[Handler 1775] Received value 1771 from Client PID 1775.
+[Handler 1776] Received value 1772 from Client PID 1776.
+[PID 1774] Error receiving messages: Address already in use
+.[PID 1775] Error receiving messages: Address already in use
+.[PID 1773] Error receiving messages: Address already in use
+.[Handler 1773] Receieved 5 messages.
+[Handler 1774] Receieved 5 messages.
+[Handler 1775] Receieved 5 messages.
+[PID 1776] Error receiving messages: Address already in use
+.[Handler 1773] Handler process terminating.
+[Handler 1774] Handler process terminating.
+[Handler 1776] Receieved 5 messages.
+[Handler 1775] Handler process terminating.
+[Handler 1776] Handler process terminating.
+[Server 1725] Server terminating.
+[INFO] Server will use port 1136 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 1899] This is a client process.
+
+Step 2l: Running fork_clients test...
+[PID 1902] This is a client process.
+[PID 1903] This is a client process.
+
+Step 2m: Running receive_messages test...
+
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+
+Step 2p: Running fork_client_connection_handler test...
+
+Step 2q: Running wait_for_client_connections test...
+
+Step 2r: Running run_server test...
+[Server 1911] This process is a server.
+[PID 1911] Could not bind to socket ID #1911-4: Address already in use.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1439 for running program.
+[PID 1912] This is a client process.
+[PID 1913] This is a client process.
+[PID 1914] This is a client process.
+[Server 1870] This process is a server.
+[PID 1915] This is a client process.
+[Server 1870] Listening for connections.
+[Handler 1916] Received value 1912 from Client PID 1916.
+[Handler 1917] Received value 1913 from Client PID 1917.
+[Handler 1918] Received value 1914 from Client PID 1918.
+[Handler 1919] Received value 1915 from Client PID 1919.
+[Handler 1916] Received value 1912 from Client PID 1916.
+[Handler 1917] Received value 1913 from Client PID 1917.
+[Handler 1918] Received value 1914 from Client PID 1918.
+[Handler 1919] Received value 1915 from Client PID 1919.
+[Handler 1916] Received value 1912 from Client PID 1916.
+[Handler 1917] Received value 1913 from Client PID 1917.
+[Handler 1918] Received value 1914 from Client PID 1918.
+[Handler 1919] Received value 1915 from Client PID 1919.
+[Handler 1916] Received value 1912 from Client PID 1916.
+[Handler 1917] Received value 1913 from Client PID 1917.
+[Handler 1918] Received value 1914 from Client PID 1918.
+[Handler 1919] Received value 1915 from Client PID 1919.
+[Handler 1916] Received value 1912 from Client PID 1916.
+[Handler 1917] Received value 1913 from Client PID 1917.
+[Handler 1918] Received value 1914 from Client PID 1918.
+[Handler 1919] Received value 1915 from Client PID 1919.
+[Handler 1916] Receieved 5 messages.
+[Handler 1916] Handler process terminating.
+[Handler 1917] Receieved 5 messages.
+[Handler 1918] Receieved 5 messages.
+[Handler 1918] Handler process terminating.
+[Handler 1917] Handler process terminating.
+[Handler 1919] Receieved 5 messages.
+[Handler 1919] Handler process terminating.
+[Server 1870] Server terminating.
+[INFO] Server will use port 1489 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 2011] This is a client process.
+
+Step 2l: Running fork_clients test...
+[PID 2014] This is a client process.
+[PID 2015] This is a client process.
+[PID 2016] This is a client process.
+[PID 2017] This is a client process.
+[PID 2018] This is a client process.
+[PID 2019] This is a client process.
+
+Step 2m: Running receive_messages test...
+
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+
+Step 2p: Running fork_client_connection_handler test...
+
+Step 2q: Running wait_for_client_connections test...
+
+Step 2r: Running run_server test...
+[Server 2027] This process is a server.
+[PID 2027] Could not bind to socket ID #2027-4: Address already in use.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1840 for running program.
+[PID 2028] This is a client process.
+[PID 2029] This is a client process.
+[PID 2030] This is a client process.
+[Server 1982] This process is a server.
+[PID 2031] This is a client process.
+[Server 1982] Listening for connections.
+[Handler 2032] Received value 2028 from Client PID 2032.
+[Handler 2033] Received value 2029 from Client PID 2033.
+[Handler 2034] Received value 2030 from Client PID 2034.
+[Handler 2035] Received value 2031 from Client PID 2035.
+[Handler 2032] Received value 2028 from Client PID 2032.
+[Handler 2033] Received value 2029 from Client PID 2033.
+[Handler 2034] Received value 2030 from Client PID 2034.
+[Handler 2035] Received value 2031 from Client PID 2035.
+[Handler 2032] Received value 2028 from Client PID 2032.
+[Handler 2033] Received value 2029 from Client PID 2033.
+[Handler 2034] Received value 2030 from Client PID 2034.
+[Handler 2035] Received value 2031 from Client PID 2035.
+[Handler 2032] Received value 2028 from Client PID 2032.
+[Handler 2033] Received value 2029 from Client PID 2033.
+[Handler 2034] Received value 2030 from Client PID 2034.
+[Handler 2035] Received value 2031 from Client PID 2035.
+[Handler 2032] Received value 2028 from Client PID 2032.
+[Handler 2033] Received value 2029 from Client PID 2033.
+[Handler 2034] Received value 2030 from Client PID 2034.
+[Handler 2035] Received value 2031 from Client PID 2035.
+[Handler 2032] Receieved 5 messages.
+[Handler 2032] Handler process terminating.
+[Handler 2033] Receieved 5 messages.
+[Handler 2033] Handler process terminating.
+[Handler 2034] Receieved 5 messages.
+[Handler 2034] Handler process terminating.
+[Handler 2035] Receieved 5 messages.
+[Handler 2035] Handler process terminating.
+[Server 1982] Server terminating.
+[INFO] Server will use port 1410 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 2127] This is a client process.
+
+Step 2l: Running fork_clients test...
+[PID 2130] This is a client process.
+[PID 2131] This is a client process.
+[PID 2132] This is a client process.
+[PID 2133] This is a client process.
+[PID 2134] This is a client process.
+[PID 2135] This is a client process.
+
+Step 2m: Running receive_messages test...
+[Handler 2137] Received value 999 from Client PID 2137.
+[Handler 2137] Received value 999 from Client PID 2137.
+
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 2141] Received value 999 from Client PID 2141.
+[Handler 2141] Received value 999 from Client PID 2141.
+[Handler 2141] Received value 999 from Client PID 2141.
+[Handler 2141] Received value 999 from Client PID 2141.
+[Handler 2141] Receieved 4 messages.
+[Handler 2141] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 2144] Received value 999 from Client PID 2144.
+[Handler 2144] Received value 999 from Client PID 2144.
+[Handler 2144] Received value 999 from Client PID 2144.
+[Handler 2144] Receieved 3 messages.
+[Handler 2144] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 2149] Received value 999 from Client PID 2149.
+[Handler 2149] Received value 999 from Client PID 2149.
+[Handler 2149] Received value 999 from Client PID 2149.
+[Handler 2149] Receieved 3 messages.
+[Handler 2150] Received value 999 from Client PID 2150.
+[Handler 2149] Handler process terminating.
+[Handler 2150] Received value 999 from Client PID 2150.
+[Handler 2150] Received value 999 from Client PID 2150.
+[Handler 2150] Receieved 3 messages.
+[Handler 2150] Handler process terminating.
+[Handler 2151] Received value 999 from Client PID 2151.
+[Handler 2151] Received value 999 from Client PID 2151.
+[Handler 2151] Received value 999 from Client PID 2151.
+[Handler 2151] Receieved 3 messages.
+[Handler 2151] Handler process terminating.
+[Handler 2152] Received value 999 from Client PID 2152.
+[Handler 2152] Received value 999 from Client PID 2152.
+[Handler 2152] Received value 999 from Client PID 2152.
+[Handler 2152] Receieved 3 messages.
+[Handler 2153] Received value 999 from Client PID 2153.
+[Handler 2153] Received value 999 from Client PID 2153.
+[Handler 2152] Handler process terminating.
+[Handler 2153] Received value 999 from Client PID 2153.
+[Handler 2153] Receieved 3 messages.
+[Handler 2154] Received value 999 from Client PID 2154.
+[Handler 2153] Handler process terminating.
+[Handler 2154] Received value 999 from Client PID 2154.
+[Handler 2154] Received value 999 from Client PID 2154.
+[Handler 2154] Receieved 3 messages.
+[Handler 2154] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 2156] This process is a server.
+[Server 2156] Listening for connections.
+[Handler 2157] Received value 999 from Client PID 2157.
+[Handler 2157] Received value 999 from Client PID 2157.
+[Handler 2157] Receieved 2 messages.
+[Handler 2158] Received value 999 from Client PID 2158.
+[Handler 2158] Received value 999 from Client PID 2158.
+[Handler 2158] Receieved 2 messages.
+[Handler 2158] Handler process terminating.
+[Handler 2159] Received value 999 from Client PID 2159.
+[Handler 2159] Received value 999 from Client PID 2159.
+[Handler 2159] Receieved 2 messages.
+[Handler 2159] Handler process terminating.
+[Handler 2160] Received value 999 from Client PID 2160.
+[Handler 2160] Received value 999 from Client PID 2160.
+[Handler 2160] Receieved 2 messages.
+[Handler 2160] Handler process terminating.
+[Handler 2157] Handler process terminating.
+[Server 2156] Server terminating.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1708 for running program.
+[PID 2161] This is a client process.
+[PID 2162] This is a client process.
+[PID 2163] This is a client process.
+[Server 2098] This process is a server.
+[PID 2164] This is a client process.
+[Server 2098] Listening for connections.
+[Handler 2165] Received value 2161 from Client PID 2165.
+[Handler 2166] Received value 2162 from Client PID 2166.
+[Handler 2167] Received value 2163 from Client PID 2167.
+[Handler 2168] Received value 2164 from Client PID 2168.
+[Handler 2165] Received value 2161 from Client PID 2165.
+[Handler 2166] Received value 2162 from Client PID 2166.
+[Handler 2167] Received value 2163 from Client PID 2167.
+[Handler 2168] Received value 2164 from Client PID 2168.
+[Handler 2165] Received value 2161 from Client PID 2165.
+[Handler 2166] Received value 2162 from Client PID 2166.
+[Handler 2167] Received value 2163 from Client PID 2167.
+[Handler 2168] Received value 2164 from Client PID 2168.
+[Handler 2165] Received value 2161 from Client PID 2165.
+[Handler 2166] Received value 2162 from Client PID 2166.
+[Handler 2167] Received value 2163 from Client PID 2167.
+[Handler 2168] Received value 2164 from Client PID 2168.
+[Handler 2165] Received value 2161 from Client PID 2165.
+[Handler 2166] Received value 2162 from Client PID 2166.
+[Handler 2167] Received value 2163 from Client PID 2167.
+[Handler 2168] Received value 2164 from Client PID 2168.
+[Handler 2165] Receieved 5 messages.
+[Handler 2165] Handler process terminating.
+[Handler 2166] Receieved 5 messages.
+[Handler 2166] Handler process terminating.
+[Handler 2167] Receieved 5 messages.
+[Handler 2167] Handler process terminating.
+[Handler 2168] Receieved 5 messages.
+[Handler 2168] Handler process terminating.
+[Server 2098] Server terminating.
+[INFO] Server will use port 1257 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 2260] This is a client process.
+
+Step 2l: Running fork_clients test...
+[PID 2263] This is a client process.
+[PID 2264] This is a client process.
+[PID 2265] This is a client process.
+[PID 2266] This is a client process.
+[PID 2267] This is a client process.
+
+Step 2m: Running receive_messages test...
+[Handler 2269] Received value 999 from Client PID 2269.
+[Handler 2269] Received value 999 from Client PID 2269.
+[Handler 2269] Received value 999 from Client PID 2269.
+[Handler 2269] Received value 999 from Client PID 2269.
+[Handler 2269] Received value 999 from Client PID 2269.
+
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 2273] Received value 999 from Client PID 2273.
+[Handler 2273] Received value 999 from Client PID 2273.
+[Handler 2273] Received value 999 from Client PID 2273.
+[Handler 2273] Receieved 3 messages.
+[Handler 2273] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 2276] Received value 999 from Client PID 2276.
+[Handler 2276] Received value 999 from Client PID 2276.
+[Handler 2276] Received value 999 from Client PID 2276.
+[Handler 2276] Received value 999 from Client PID 2276.
+[Handler 2276] Received value 999 from Client PID 2276.
+[Handler 2276] Received value 999 from Client PID 2276.
+[Handler 2276] Receieved 6 messages.
+[Handler 2276] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 2281] Received value 999 from Client PID 2281.
+[Handler 2281] Received value 999 from Client PID 2281.
+[Handler 2281] Received value 999 from Client PID 2281.
+[Handler 2282] Received value 999 from Client PID 2282.
+[Handler 2281] Received value 999 from Client PID 2281.
+[Handler 2282] Received value 999 from Client PID 2282.
+[Handler 2281] Received value 999 from Client PID 2281.
+[Handler 2281] Received value 999 from Client PID 2281.
+[Handler 2282] Received value 999 from Client PID 2282.
+[Handler 2281] Receieved 6 messages.
+[Handler 2281] Handler process terminating.
+[Handler 2282] Received value 999 from Client PID 2282.
+[Handler 2283] Received value 999 from Client PID 2283.
+[Handler 2282] Received value 999 from Client PID 2282.
+[Handler 2283] Received value 999 from Client PID 2283.
+[Handler 2282] Received value 999 from Client PID 2282.
+[Handler 2283] Received value 999 from Client PID 2283.
+[Handler 2283] Received value 999 from Client PID 2283.
+[Handler 2282] Receieved 6 messages.
+[Handler 2283] Received value 999 from Client PID 2283.
+[Handler 2283] Received value 999 from Client PID 2283.
+[Handler 2282] Handler process terminating.
+[Handler 2283] Receieved 6 messages.
+[Handler 2283] Handler process terminating.
+[Handler 2284] Received value 999 from Client PID 2284.
+[Handler 2284] Received value 999 from Client PID 2284.
+[Handler 2284] Received value 999 from Client PID 2284.
+[Handler 2284] Received value 999 from Client PID 2284.
+[Handler 2284] Received value 999 from Client PID 2284.
+[Handler 2284] Received value 999 from Client PID 2284.
+[Handler 2284] Receieved 6 messages.
+[Handler 2284] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 2286] This process is a server.
+[Server 2286] Listening for connections.
+[Handler 2287] Received value 999 from Client PID 2287.
+[Handler 2287] Received value 999 from Client PID 2287.
+[Handler 2287] Received value 999 from Client PID 2287.
+[Handler 2287] Received value 999 from Client PID 2287.
+[Handler 2287] Received value 999 from Client PID 2287.
+[Handler 2288] Received value 999 from Client PID 2288.
+[Handler 2287] Received value 999 from Client PID 2287.
+[Handler 2288] Received value 999 from Client PID 2288.
+[Handler 2288] Received value 999 from Client PID 2288.
+[Handler 2287] Receieved 6 messages.
+[Handler 2288] Received value 999 from Client PID 2288.
+[Handler 2287] Handler process terminating.
+[Handler 2288] Received value 999 from Client PID 2288.
+[Handler 2288] Received value 999 from Client PID 2288.
+[Handler 2289] Received value 999 from Client PID 2289.
+[Handler 2288] Receieved 6 messages.
+[Handler 2289] Received value 999 from Client PID 2289.
+[Handler 2288] Handler process terminating.
+[Handler 2289] Received value 999 from Client PID 2289.
+[Handler 2289] Received value 999 from Client PID 2289.
+[Handler 2290] Received value 999 from Client PID 2290.
+[Handler 2289] Received value 999 from Client PID 2289.
+[Handler 2290] Received value 999 from Client PID 2290.
+[Handler 2289] Received value 999 from Client PID 2289.
+[Handler 2290] Received value 999 from Client PID 2290.
+[Handler 2289] Receieved 6 messages.
+[Handler 2290] Received value 999 from Client PID 2290.
+[Handler 2290] Received value 999 from Client PID 2290.
+[Handler 2291] Received value 999 from Client PID 2291.
+[Handler 2290] Received value 999 from Client PID 2290.
+[Handler 2291] Received value 999 from Client PID 2291.
+[Handler 2290] Receieved 6 messages.
+[Handler 2291] Received value 999 from Client PID 2291.
+[Handler 2291] Received value 999 from Client PID 2291.
+[Handler 2291] Received value 999 from Client PID 2291.
+[Handler 2292] Received value 999 from Client PID 2292.
+[Handler 2291] Received value 999 from Client PID 2291.
+[Handler 2292] Received value 999 from Client PID 2292.
+[Handler 2291] Receieved 6 messages.
+[Handler 2292] Received value 999 from Client PID 2292.
+[Handler 2291] Handler process terminating.
+[Handler 2292] Received value 999 from Client PID 2292.
+[Handler 2292] Received value 999 from Client PID 2292.
+[Handler 2292] Received value 999 from Client PID 2292.
+[Handler 2292] Receieved 6 messages.
+[Handler 2292] Handler process terminating.
+[Handler 2289] Handler process terminating.
+[Handler 2290] Handler process terminating.
+[Server 2286] Server terminating.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1098 for running program.
+[PID 2293] This is a client process.
+[PID 2294] This is a client process.
+[PID 2295] This is a client process.
+[PID 2296] This is a client process.
+[Server 2231] This process is a server.
+[Server 2231] Listening for connections.
+[Handler 2297] Received value 2293 from Client PID 2297.
+[Handler 2298] Received value 2294 from Client PID 2298.
+[Handler 2299] Received value 2295 from Client PID 2299.
+[Handler 2300] Received value 2296 from Client PID 2300.
+[Handler 2297] Received value 2293 from Client PID 2297.
+[Handler 2298] Received value 2294 from Client PID 2298.
+[Handler 2299] Received value 2295 from Client PID 2299.
+[Handler 2300] Received value 2296 from Client PID 2300.
+[Handler 2297] Received value 2293 from Client PID 2297.
+[Handler 2298] Received value 2294 from Client PID 2298.
+[Handler 2299] Received value 2295 from Client PID 2299.
+[Handler 2300] Received value 2296 from Client PID 2300.
+[Handler 2297] Received value 2293 from Client PID 2297.
+[Handler 2299] Received value 2295 from Client PID 2299.
+[Handler 2300] Received value 2296 from Client PID 2300.
+[Handler 2298] Received value 2294 from Client PID 2298.
+[Handler 2297] Received value 2293 from Client PID 2297.
+[Handler 2298] Received value 2294 from Client PID 2298.
+[Handler 2299] Received value 2295 from Client PID 2299.
+[Handler 2300] Received value 2296 from Client PID 2300.
+[Handler 2297] Receieved 5 messages.
+[Handler 2298] Receieved 5 messages.
+[Handler 2297] Handler process terminating.
+[Handler 2298] Handler process terminating.
+[Handler 2299] Receieved 5 messages.
+[Handler 2300] Receieved 5 messages.
+[Handler 2300] Handler process terminating.
+[Handler 2299] Handler process terminating.
+[Server 2231] Server terminating.
+[INFO] Server will use port 1154 for unit tests.
+
+==========
+Running tests...
+
+If you encounter situations where multiple tests are failing, it may be due to the port being in use.
+You should try re-running the tests to see if the issue resolves itself when a new port is randomly chosen on a new test run.
+
+Step 2c: Running get_programmer_name test...
+
+Step 2d: Running generate_seed test...
+These tests are relatively slow. Please be patient.
+
+Step 2e: Running get_socket test...
+
+Step 2f: Running build_socket_settings test...
+
+Step 2g: Running generate_message test...
+
+Step 2h: Running generate_multiple_messages test...
+
+Step 2i: Running send_message test...
+
+Step 2j: Running send_multiple_messages test...
+This test cannot check if you are sleeping for the specified number of seconds between messages. You must check this yourself.
+
+Step 2k: Running run_client test...
+This test cannot check if you are seeding the random number generator. You must check this yourself.
+[PID 2392] This is a client process.
+
+Step 2l: Running fork_clients test...
+[PID 2395] This is a client process.
+[PID 2396] This is a client process.
+[PID 2397] This is a client process.
+[PID 2398] This is a client process.
+[PID 2399] This is a client process.
+[PID 2400] This is a client process.
+
+Step 2m: Running receive_messages test...
+[Handler 2402] Received value 999 from Client PID 2402.
+[Handler 2402] Received value 999 from Client PID 2402.
+[Handler 2402] Received value 999 from Client PID 2402.
+[Handler 2402] Received value 999 from Client PID 2402.
+[Handler 2402] Received value 999 from Client PID 2402.
+
+Step 2n: Running accept_connection test...
+
+Step 2o: Running handle_accepted_client_connection test...
+[Handler 2406] Received value 999 from Client PID 2406.
+[Handler 2406] Received value 999 from Client PID 2406.
+[Handler 2406] Receieved 2 messages.
+[Handler 2406] Handler process terminating.
+
+Step 2p: Running fork_client_connection_handler test...
+[Handler 2409] Received value 999 from Client PID 2409.
+[Handler 2409] Received value 999 from Client PID 2409.
+[Handler 2409] Received value 999 from Client PID 2409.
+[Handler 2409] Received value 999 from Client PID 2409.
+[Handler 2409] Received value 999 from Client PID 2409.
+[Handler 2409] Receieved 5 messages.
+[Handler 2409] Handler process terminating.
+
+Step 2q: Running wait_for_client_connections test...
+[Handler 2414] Received value 999 from Client PID 2414.
+[Handler 2414] Received value 999 from Client PID 2414.
+[Handler 2414] Received value 999 from Client PID 2414.
+[Handler 2414] Received value 999 from Client PID 2414.
+[Handler 2414] Receieved 4 messages.
+[Handler 2414] Handler process terminating.
+[Handler 2415] Received value 999 from Client PID 2415.
+[Handler 2415] Received value 999 from Client PID 2415.
+[Handler 2415] Received value 999 from Client PID 2415.
+[Handler 2415] Received value 999 from Client PID 2415.
+[Handler 2415] Receieved 4 messages.
+[Handler 2416] Received value 999 from Client PID 2416.
+[Handler 2415] Handler process terminating.
+[Handler 2416] Received value 999 from Client PID 2416.
+[Handler 2416] Received value 999 from Client PID 2416.
+[Handler 2416] Received value 999 from Client PID 2416.
+[Handler 2416] Receieved 4 messages.
+[Handler 2417] Received value 999 from Client PID 2417.
+[Handler 2417] Received value 999 from Client PID 2417.
+[Handler 2416] Handler process terminating.
+[Handler 2417] Received value 999 from Client PID 2417.
+[Handler 2417] Received value 999 from Client PID 2417.
+[Handler 2417] Receieved 4 messages.
+[Handler 2417] Handler process terminating.
+[Handler 2418] Received value 999 from Client PID 2418.
+[Handler 2418] Received value 999 from Client PID 2418.
+[Handler 2418] Received value 999 from Client PID 2418.
+[Handler 2418] Received value 999 from Client PID 2418.
+[Handler 2419] Received value 999 from Client PID 2419.
+[Handler 2418] Receieved 4 messages.
+[Handler 2419] Received value 999 from Client PID 2419.
+[Handler 2419] Received value 999 from Client PID 2419.
+[Handler 2419] Received value 999 from Client PID 2419.
+[Handler 2419] Receieved 4 messages.
+[Handler 2419] Handler process terminating.
+[Handler 2418] Handler process terminating.
+
+Step 2r: Running run_server test...
+[Server 2421] This process is a server.
+[Server 2421] Listening for connections.
+[Handler 2422] Received value 999 from Client PID 2422.
+[Handler 2422] Received value 999 from Client PID 2422.
+[Handler 2422] Received value 999 from Client PID 2422.
+[Handler 2423] Received value 999 from Client PID 2423.
+[Handler 2423] Received value 999 from Client PID 2423.
+[Handler 2422] Received value 999 from Client PID 2422.
+[Handler 2423] Received value 999 from Client PID 2423.
+[Handler 2422] Received value 999 from Client PID 2422.
+[Handler 2423] Received value 999 from Client PID 2423.
+[Handler 2422] Receieved 5 messages.
+[Handler 2423] Received value 999 from Client PID 2423.
+[Handler 2423] Receieved 5 messages.
+[Handler 2422] Handler process terminating.
+[Handler 2423] Handler process terminating.
+[Server 2421] Server terminating.
+
+
+Your instructor may evaluate your program with different unit tests than were provided to you.
+
+==========
+
+Code written by Christopher Jones.
+[INFO] Server will use port 1917 for running program.
+[PID 2424] This is a client process.
+[PID 2425] This is a client process.
+[PID 2426] This is a client process.
+[Server 2363] This process is a server.
+[PID 2427] This is a client process.
+[Server 2363] Listening for connections.
+[Handler 2428] Received value 2424 from Client PID 2428.
+[Handler 2429] Received value 2425 from Client PID 2429.
+[Handler 2430] Received value 2426 from Client PID 2430.
+[Handler 2431] Received value 2427 from Client PID 2431.
+[Handler 2428] Received value 2424 from Client PID 2428.
+[Handler 2429] Received value 2425 from Client PID 2429.
+[Handler 2430] Received value 2426 from Client PID 2430.
+[Handler 2431] Received value 2427 from Client PID 2431.
+[Handler 2428] Received value 2424 from Client PID 2428.
+[Handler 2429] Received value 2425 from Client PID 2429.
+[Handler 2430] Received value 2426 from Client PID 2430.
+[Handler 2431] Received value 2427 from Client PID 2431.
+[Handler 2428] Received value 2424 from Client PID 2428.
+[Handler 2429] Received value 2425 from Client PID 2429.
+[Handler 2430] Received value 2426 from Client PID 2430.
+[Handler 2431] Received value 2427 from Client PID 2431.
+[Handler 2428] Received value 2424 from Client PID 2428.
+[Handler 2429] Received value 2425 from Client PID 2429.
+[Handler 2430] Received value 2426 from Client PID 2430.
+[Handler 2431] Received value 2427 from Client PID 2431.
+[Handler 2428] Receieved 5 messages.
+[Handler 2428] Handler process terminating.
+[Handler 2429] Receieved 5 messages.
+[Handler 2429] Handler process terminating.
+[Handler 2430] Receieved 5 messages.
+[Handler 2430] Handler process terminating.
+[Handler 2431] Receieved 5 messages.
+[Handler 2431] Handler process terminating.
+[Server 2363] Server terminating.
